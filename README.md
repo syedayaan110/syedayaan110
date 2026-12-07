@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/syedayaan110/RailAI-Sentinel-X/main/assets/ultra-instinct-banner.svg" alt="Ultra Instinct inspired silver, blue and violet energy banner" width="100%">
-  <h1>Hey, I'm Ayaan 👋</h1>
+  <img src="assets/ultra-instinct-animated.svg" alt="Ultra Instinct inspired silver, blue and violet energy banner" width="100%">
+  <h1>Ayaan Hasan | AI Engineering Portfolio</h1>
   <p><strong>CSE (AI & ML) student · AI builder · Curious about neurotechnology</strong></p>
   <p>
     <a href="https://railai-sentinel-x.vercel.app"><img src="https://img.shields.io/badge/Explore-RailAI%20Sentinel%20X-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore RailAI Sentinel X"></a>
@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/syedayaan110/RailAI-Sentinel-X/main/assets/power-divider.svg" width="100%" alt="">
 
-## ⚡ Current arc
+## ⚡ Featured project · Current arc
 
 **[RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X)** is my railway-inspired research and decision-support prototype. It brings together delay-estimation experiments, sensor fusion, browser-based object detection and simulation tools.
 
@@ -18,13 +18,19 @@
 - [Read the project documentation](https://github.com/syedayaan110/RailAI-Sentinel-X/tree/main/docs)
 - [Explore the release and deployment history](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/DEPLOYMENTS.md)
 
-## 🧠 What I'm exploring
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=9CBFFF&center=true&vCenter=true&width=650&lines=Python+%7C+Applied+AI;Computer+Vision+%7C+Research;Always+learning.+Always+building." alt="Animated technical interests"></p>
+
+| Project | Status | Explore |
+|---|---|---|
+| RailAI Sentinel X | Research prototype | [Source](https://github.com/syedayaan110/RailAI-Sentinel-X) · [Live demo](https://railai-sentinel-x.vercel.app) |
+
+## 🧠 Research interests · Next arc
 
 - Applied machine learning and computer vision
 - EEG, brain-computer interfaces and neurotechnology
 - Reliable model evaluation, data pipelines and practical AI systems
 
-## 🛠️ Tools in my current workflow
+## 🛠️ Technology stack · Training grounds
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
@@ -44,3 +50,6 @@ Build the fundamentals. Measure what works. Be honest about what doesn't. Repeat
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=syedayaan110&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C9D7E8&text_color=9BB2CE&icon_color=8BCBFF" alt="GitHub account statistics">
 </div>
+
+<p align="center"><img src="https://raw.githubusercontent.com/syedayaan110/RailAI-Sentinel-X/main/assets/power-divider.svg" width="100%" alt="Seven Dragon Balls divider"></p>
+<p align="center"><sub>Unofficial Dragon Ball-inspired fan theme · Engineering portfolio</sub></p>
