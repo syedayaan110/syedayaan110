@@ -1,55 +1,63 @@
 <div align="center">
-  <img src="assets/ultra-instinct-animated.svg" alt="Ultra Instinct inspired silver, blue and violet energy banner" width="100%">
-  <h1>Ayaan Hasan | AI Engineering Portfolio</h1>
-  <p><strong>CSE (AI & ML) student · AI builder · Curious about neurotechnology</strong></p>
-  <p>
-    <a href="https://railai-sentinel-x.vercel.app"><img src="https://img.shields.io/badge/Explore-RailAI%20Sentinel%20X-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Explore RailAI Sentinel X"></a>
-    <a href="https://github.com/syedayaan110"><img src="https://img.shields.io/badge/GitHub-syedayaan110-1f2937?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"></a>
-  </p>
+<img src="assets/ultra-instinct-animated.svg" alt="Ayaan Hasan — animated Ultra Instinct banner" width="100%">
+
+[![GitHub](https://img.shields.io/badge/GitHub-syedayaan110-171c31?style=for-the-badge&logo=github)](https://github.com/syedayaan110)
+[![Live demo](https://img.shields.io/badge/RailAI-Live%20demo-f18b42?style=for-the-badge&logo=vercel)](https://railai-sentinel-x.vercel.app)
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1200&color=A9CAFF&center=true&vCenter=true&width=650&lines=AI+%26+ML+Undergraduate;Python+%7C+Computer+Vision;Neurotechnology+%7C+Research;Always+learning.+Always+building." alt="Animated introduction">
 </div>
 
-<img src="https://raw.githubusercontent.com/syedayaan110/RailAI-Sentinel-X/main/assets/power-divider.svg" width="100%" alt="">
+<img src="https://raw.githubusercontent.com/syedayaan110/RailAI-Sentinel-X/main/assets/power-divider.svg" width="100%" alt="Seven Dragon Balls">
 
-## ⚡ Featured project · Current arc
+## 01 · The Saiyan path
 
-**[RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X)** is my railway-inspired research and decision-support prototype. It brings together delay-estimation experiments, sensor fusion, browser-based object detection and simulation tools.
+<img src="assets/mission.svg" width="100%" alt="Ayaan Hasan, first-year B.Tech CSE AI and ML student at Integral University Lucknow; learning Python, applied AI, computer vision and software engineering, with long-term BCI research interests.">
 
-- [Open the live research demo](https://railai-sentinel-x.vercel.app)
-- [Read the project documentation](https://github.com/syedayaan110/RailAI-Sentinel-X/tree/main/docs)
-- [Explore the release and deployment history](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/DEPLOYMENTS.md)
+## 02 · Technology arsenal
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=9CBFFF&center=true&vCenter=true&width=650&lines=Python+%7C+Applied+AI;Computer+Vision+%7C+Research;Always+learning.+Always+building." alt="Animated technical interests"></p>
+<img src="assets/arsenal.svg" width="100%" alt="Learning Python, HTML and CSS; project stack FastAPI, NumPy, Pandas, scikit-learn, TensorFlow.js, COCO-SSD, Git, GitHub and Vercel.">
 
-| Project | Status | Explore |
-|---|---|---|
-| RailAI Sentinel X | Research prototype | [Source](https://github.com/syedayaan110/RailAI-Sentinel-X) · [Live demo](https://railai-sentinel-x.vercel.app) |
+## 03 · Developer dossier & activity
 
-## 🧠 Research interests · Next arc
-
-- Applied machine learning and computer vision
-- EEG, brain-computer interfaces and neurotechnology
-- Reliable model evaluation, data pipelines and practical AI systems
-
-## 🛠️ Technology stack · Training grounds
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
-  <img src="https://img.shields.io/badge/TensorFlow.js-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow.js">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel">
-</p>
-
-## 🥋 Training mindset
-
-Build the fundamentals. Measure what works. Be honest about what doesn't. Repeat until the work speaks for itself.
+<img src="assets/identity.svg" width="100%" alt="Developer dossier: Ayaan Hasan, AI and ML undergraduate, RailAI Sentinel X research prototype, interested in AI, neurotechnology and photography.">
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=syedayaan110&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C9D7E8&text_color=9BB2CE&icon_color=8BCBFF" alt="GitHub account statistics">
+<a href="https://github.com/syedayaan110"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=syedayaan110&show_icons=true&hide_border=true&bg_color=10172C&title_color=FFAE62&text_color=D6DEF2&icon_color=8EBCFF" alt="GitHub statistics"></a>
+<a href="https://github.com/syedayaan110?tab=repositories"><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedayaan110&layout=compact&hide_border=true&bg_color=10172C&title_color=FFAE62&text_color=D6DEF2" alt="Repository language breakdown"></a>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=syedayaan110&bg_color=10172c&color=d6def2&line=ffae62&point=8ebcff&hide_border=true" alt="GitHub contribution activity graph">
 </div>
 
-<p align="center"><img src="https://raw.githubusercontent.com/syedayaan110/RailAI-Sentinel-X/main/assets/power-divider.svg" width="100%" alt="Seven Dragon Balls divider"></p>
-<p align="center"><sub>Unofficial Dragon Ball-inspired fan theme · Engineering portfolio</sub></p>
+## 04 · Featured missions
+
+### [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X)
+
+Railway-inspired AI decision-support research prototype: delay estimation, sensor fusion, browser-local object detection, corridor simulation and model evaluation.
+
+| Release | Demo |
+|---|---|
+| Current V6.3 | [Launch](https://railai-sentinel-x.vercel.app) |
+| V6.2 | [Launch](https://railai-sentinel-8gk0h2aur-ayaan-hasan.vercel.app) |
+| V6.1 | [Launch](https://railai-sentinel-frp0v8tda-ayaan-hasan.vercel.app) |
+
+[Source](https://github.com/syedayaan110/RailAI-Sentinel-X) · [Documentation](https://github.com/syedayaan110/RailAI-Sentinel-X/tree/main/docs) · [Safety and validation](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/SAFETY_AND_VALIDATION.md)
+
+Research/demo only; not certified for railway operations.
+
+## 05 · Future research arcs
+
+<img src="assets/research.svg" width="100%" alt="Research roadmap: reproducible RailAI evaluation, exploratory AURA AI research and public EEG datasets toward trained intention decoding and non-invasive assistive interfaces.">
+
+AURA and the BCI initiative are research ambitions, not completed or validated products.
+
+## 06 · Connect
+
+<div align="center">
+
+[![GitHub repositories](https://img.shields.io/badge/Explore-my%20repositories-526cb5?style=for-the-badge&logo=github)](https://github.com/syedayaan110?tab=repositories)
+[![RailAI project](https://img.shields.io/badge/Explore-RailAI-f18b42?style=for-the-badge)](https://github.com/syedayaan110/RailAI-Sentinel-X)
+
+<img src="https://raw.githubusercontent.com/syedayaan110/RailAI-Sentinel-X/main/assets/power-divider.svg" width="100%" alt="Seven Dragon Balls">
+
+<sub>Unofficial Dragon Ball-inspired fan theme · Build the fundamentals. Measure what works. Keep evolving.</sub>
+</div>
