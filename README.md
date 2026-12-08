@@ -9,20 +9,9 @@
 
 </div>
 
-<img src="assets/about-life.svg?v=3" width="100%" alt="Mission: applied AI, programming, AURA and BCI research. Hobbies: photography, videography, fitness and event management.">
+I’m Ayaan, a B.Tech Computer Science student specializing in AI and ML at Integral University, Lucknow. I build Python projects around two questions: how can AI help someone make a decision, and how can we check that it did the right thing?
 
-<img src="assets/stack.svg?v=3" width="100%" alt="Animated technology orbit. Learning Python, HTML and CSS; project tools FastAPI, NumPy, Pandas, scikit-learn, TensorFlow.js, COCO-SSD, Git, GitHub and Vercel.">
-
-<img src="assets/id-dashboard.svg?v=3" width="100%" alt="Animated developer identity card and current research roadmap.">
-
-## 04 · Field statistics
-
-<div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=syedayaan110&show_icons=true&hide_border=true&bg_color=101522&title_color=FFAE62&text_color=D6DEF2&icon_color=8EBCFF" alt="GitHub statistics">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedayaan110&layout=compact&hide_border=true&bg_color=101522&title_color=FFAE62&text_color=D6DEF2" alt="Repository language breakdown">
-</div>
-
-## 05 · Featured missions
+## Selected projects
 
 ### [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X)
 
@@ -39,11 +28,32 @@ Railway-inspired AI decision-support research prototype: delay estimation, senso
 Research/demo only; not certified for railway operations.
 
 
+### OPTIMUS
+
+A local personal assistant for Windows. A single command can save study tasks, record an expense in rupees and produce a weekly plan. The text prototype passed 20 scripted cases, including three expected refusals. Voice input and the global stop shortcut are awaiting laptop testing.
+
+## Skills and interests
+
+<img src="assets/about-life.svg?v=3" width="100%" alt="Mission: applied AI, programming, AURA and BCI research. Hobbies: photography, videography, fitness and event management.">
+
+<img src="assets/stack.svg?v=3" width="100%" alt="Animated technology orbit. Learning Python, HTML and CSS; project tools FastAPI, NumPy, Pandas, scikit-learn, TensorFlow.js, COCO-SSD, Git, GitHub and Vercel.">
+
+<img src="assets/id-dashboard.svg?v=3" width="100%" alt="Animated developer identity card and current research roadmap.">
+
+## Research interests
+
 <img src="assets/research.svg" width="100%" alt="Research roadmap">
 
 AURA and brain-computer interfaces are exploratory research ambitions, not completed products.
 
-## 06 · Contribution city
+## GitHub activity
+
+<div align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=syedayaan110&show_icons=true&hide_border=true&bg_color=101522&title_color=FFAE62&text_color=D6DEF2&icon_color=8EBCFF" alt="GitHub statistics">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedayaan110&layout=compact&hide_border=true&bg_color=101522&title_color=FFAE62&text_color=D6DEF2" alt="Repository language breakdown">
+</div>
+
+### Contribution city
 
 [Contribution city workflow](https://github.com/syedayaan110/syedayaan110/actions/workflows/contribution-city.yml) · [Native GitHub activity](https://github.com/syedayaan110?tab=overview)
 
@@ -51,7 +61,7 @@ The city is generated from actual GitHub contribution data by the daily workflow
 
 <img src="assets/contribution-city.svg" width="100%" alt="Isometric contribution city — generated after the first successful workflow run">
 
-## 07 · Connect
+## Connect
 
 <a href="https://github.com/syedayaan110?tab=repositories"><img src="assets/connect.svg?v=3" width="100%" alt="Explore Ayaan's GitHub repositories"></a>
 
