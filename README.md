@@ -28,7 +28,7 @@ Railway-inspired AI decision-support research prototype: delay estimation, senso
 Research/demo only; not certified for railway operations.
 
 
-### OPTIMUS
+### [OPTIMUS](https://github.com/syedayaan110/OPTIMUS)
 
 A local personal assistant for Windows. A single command can save study tasks, record an expense in rupees and produce a weekly plan. The text prototype passed 20 scripted cases, including three expected refusals. Voice input and the global stop shortcut are awaiting laptop testing.
 
