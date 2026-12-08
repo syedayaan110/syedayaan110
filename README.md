@@ -13,24 +13,17 @@ I’m Ayaan, a B.Tech Computer Science student specializing in AI and ML at Inte
 
 ## Selected projects
 
-### [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X)
+| Project | What you can try | Evidence |
+|---|---|---|
+| [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X) | Explore railway delay estimates, browser camera detection and corridor simulations in the [live demo](https://railai-sentinel-x.vercel.app). | [Model card](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/MODEL_CARD.md) · [Validation limits](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/SAFETY_AND_VALIDATION.md) |
+| [OPTIMUS](https://github.com/syedayaan110/OPTIMUS) | Use the [Windows setup guide](https://github.com/syedayaan110/OPTIMUS#quick-start-on-windows) to save tasks, track expenses in INR and generate a study plan. | [20 scripted text cases](https://github.com/syedayaan110/OPTIMUS/blob/main/evidence/phase1.txt). Desktop voice and stop controls await laptop testing. |
 
-Railway-inspired AI decision-support research prototype: delay estimation, sensor fusion, browser-local object detection, corridor simulation and model evaluation.
+<details>
+<summary>Earlier RailAI demos</summary>
 
-| Release | Demo |
-|---|---|
-| Current V6.3 | [Launch](https://railai-sentinel-x.vercel.app) |
-| V6.2 | [Launch](https://railai-sentinel-8gk0h2aur-ayaan-hasan.vercel.app) |
-| V6.1 | [Launch](https://railai-sentinel-frp0v8tda-ayaan-hasan.vercel.app) |
+[V6.2 visual refresh](https://railai-sentinel-8gk0h2aur-ayaan-hasan.vercel.app) · [V6.1 original lab](https://railai-sentinel-frp0v8tda-ayaan-hasan.vercel.app)
 
-[Source](https://github.com/syedayaan110/RailAI-Sentinel-X) · [Documentation](https://github.com/syedayaan110/RailAI-Sentinel-X/tree/main/docs) · [Safety and validation](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/SAFETY_AND_VALIDATION.md)
-
-Research/demo only; not certified for railway operations.
-
-
-### [OPTIMUS](https://github.com/syedayaan110/OPTIMUS)
-
-A local personal assistant for Windows. A single command can save study tasks, record an expense in rupees and produce a weekly plan. The text prototype passed 20 scripted cases, including three expected refusals. Voice input and the global stop shortcut are awaiting laptop testing.
+</details>
 
 ## Skills and interests
 
