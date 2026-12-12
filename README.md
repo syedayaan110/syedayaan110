@@ -1,35 +1,59 @@
-# Ayaan Hasan
+# Syed Mohammad Ayaan Hasan
 
-**B.Tech Computer Science & Engineering (AI & ML) · Integral University, Lucknow**
+**Computer Science & Engineering (AI & ML) student · Integral University, Lucknow**
 
-First-year student learning Python, applied machine learning and reliable software engineering. Interested in prediction uncertainty, privacy-preserving assistants and brain–computer interfaces.
+I am building my foundations in Python, machine learning and software engineering through applied projects. My interests are reliable AI systems, model evaluation and brain–computer interfaces.
 
-[LinkedIn](https://www.linkedin.com/in/syed-ayaan-a8a918418/) · [Repositories](https://github.com/syedayaan110?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/syed-ayaan-a8a918418/) · [All repositories](https://github.com/syedayaan110?tab=repositories) · [Engineering log](ENGINEERING_LOG.md)
 
-<img src="assets/hero.svg?v=3" width="100%" alt="Dragon Ball-inspired Ayaan Hasan illustration">
+**Career focus:** AI/ML and software engineering internships; research-oriented projects and collaborative development.
 
-## Selected engineering projects
+## Featured projects
 
-| Project | What you can inspect | Status |
-| --- | --- | --- |
-| [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X) | Python/FastAPI delay-estimation lab, quantile estimates, sensor fusion and browser object detection. [Demo](https://railai-sentinel-x.vercel.app) · [Model card](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/MODEL_CARD.md) · [CI](https://github.com/syedayaan110/RailAI-Sentinel-X/actions/workflows/ci.yml) | Synthetic research prototype; no operational railway validation |
-| [OPTIMUS](https://github.com/syedayaan110/OPTIMUS) | Local Python assistant with encrypted state, transaction rollback, permission previews and optional Ollama integration. [Quick start](https://github.com/syedayaan110/OPTIMUS#quick-start-on-windows) · [Test evidence](https://github.com/syedayaan110/OPTIMUS/blob/main/evidence/phase1.txt) · [Architecture](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/architecture.md) · [CI](https://github.com/syedayaan110/OPTIMUS/actions/workflows/ci.yml) | Text prototype with saved regression evidence; Windows device acceptance pending; no Android client |
+### [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X)
 
-### Try the projects
+[![RailAI CI](https://github.com/syedayaan110/RailAI-Sentinel-X/actions/workflows/ci.yml/badge.svg)](https://github.com/syedayaan110/RailAI-Sentinel-X/actions/workflows/ci.yml)
 
-- **RailAI:** change one journey input and compare the lower, median and upper estimates. See the [validation limits](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/SAFETY_AND_VALIDATION.md).
-- **OPTIMUS:** enter `task Revise Python && expense 45 tea`, then `undo`. Inspect the [regression cases](https://github.com/syedayaan110/OPTIMUS/blob/main/tests/test_brain.py) and [threat model](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/threat-model.md).
+An experimental railway delay-estimation lab with quantile estimates, sensor fusion, drift experiments and browser-local object detection.
 
-## Skills and development
+**Python · FastAPI · scikit-learn · TensorFlow.js**
 
-- **Learning:** Python, HTML/CSS, Git, debugging, testing and ML evaluation.
-- **Tools used in portfolio prototypes:** FastAPI, NumPy, pandas, scikit-learn, TensorFlow.js, SQLite and Vercel.
-- **Research direction:** AURA, an early EEG-based brain–computer interface research idea. Initial goal: evaluate cross-session generalization using public EEG recordings. Not an implemented product.
-- **Beyond code:** photography, videography and university events.
+- [Live demo](https://railai-sentinel-x.vercel.app) · [Reviewer guide](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/REVIEWER_GUIDE.md) · [Model card](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/MODEL_CARD.md)
+- [Recorded CI](https://github.com/syedayaan110/RailAI-Sentinel-X/actions/runs/49017695084): 34 tests passed on each of Python 3.12 and 3.14 (12 December 2026 UTC).
+- **Scope:** synthetic-data research prototype, not an operational railway system.
 
-## Engineering transparency
+### [OPTIMUS](https://github.com/syedayaan110/OPTIMUS)
 
-These projects are AI-assisted learning prototypes. Repository contents, test evidence and deployment links demonstrate the artifacts, not independent mastery of every component. Synthetic results, historical test runs and planned features are distinguished from real-world validation. Independent contributions and experiments should be documented as they are completed. See the [engineering log](ENGINEERING_LOG.md) for the evidence template.
+[![OPTIMUS CI](https://github.com/syedayaan110/OPTIMUS/actions/workflows/ci.yml/badge.svg)](https://github.com/syedayaan110/OPTIMUS/actions/workflows/ci.yml)
+
+A local personal assistant with encrypted state, reversible multi-step transactions, permission previews and optional local language models.
+
+**Python · SQLite · Cryptography · Ollama (optional)**
+
+- [Quick start](https://github.com/syedayaan110/OPTIMUS#quick-start-on-windows) · [Reviewer guide](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/reviewer-guide.md) · [Threat model](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/threat-model.md)
+- [Recorded CI](https://github.com/syedayaan110/OPTIMUS/actions/runs/49017802358): 16 tests passed, one skipped; 20/20 scripted outcomes, including three expected refusals (12 December 2026 UTC).
+- **Scope:** text and portable test coverage; physical Windows acceptance pending. Android client not implemented.
+
+## Learning and research
+
+| Focus | Current direction |
+| --- | --- |
+| Programming | Python, data structures, HTML/CSS, Git and debugging |
+| Applied ML | Evaluation, data quality, uncertainty and reproducibility |
+| Software engineering | API design, regression tests, transaction integrity and privacy |
+| AURA (research concept) | Public EEG datasets and cross-session intention decoding; baseline implementation is planned |
+
+## Beyond engineering
+
+University event photography and videography, creative design and team collaboration.
+
+## Development approach
+
+The showcased repositories are AI-assisted learning prototypes. Test results are tied to recorded runs; proposed features and synthetic experiments are not real-world validation. Independent contributions and reproducible experiments will be recorded in the [engineering log](ENGINEERING_LOG.md). Tools used in a project do not automatically imply independent proficiency.
+
+## Personal theme
+
+<img src="assets/hero.svg?v=3" width="100%" alt="Ayaan Hasan, Dragon Ball-inspired illustrated profile banner">
 
 <details>
 <summary>Illustrated profile and research roadmap</summary>
