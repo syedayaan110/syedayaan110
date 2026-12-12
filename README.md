@@ -1,59 +1,62 @@
-<img src="assets/hero.svg?v=3" width="100%" alt="Ayaan Hasan, first-year B.Tech CSE AI and ML student at Integral University Lucknow. Animated Ultra Instinct inspired hero.">
+# Ayaan Hasan
 
-I’m Ayaan, a computer science student at Integral University, Lucknow. I work mostly in Python. Two questions keep coming up in my projects. How much can I trust a prediction? What happens when an automated step fails halfway through?
+**B.Tech Computer Science & Engineering (AI & ML) · Integral University, Lucknow**
 
-## Selected projects
+First-year student learning Python, applied machine learning and reliable software engineering. Interested in prediction uncertainty, privacy-preserving assistants and brain–computer interfaces.
 
-### [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X)
+[LinkedIn](https://www.linkedin.com/in/syed-ayaan-a8a918418/) · [Repositories](https://github.com/syedayaan110?tab=repositories)
 
-A browser lab for exploring railway delays. Try changing a journey input and compare the median estimate with the lower and upper estimates. The public demo uses synthetic data. Its results say nothing about accuracy on live trains.
+<img src="assets/hero.svg?v=3" width="100%" alt="Dragon Ball-inspired Ayaan Hasan illustration">
 
-[Open the demo](https://railai-sentinel-x.vercel.app) · [How the model works](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/MODEL_CARD.md) · [Validation limits](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/SAFETY_AND_VALIDATION.md)
+## Selected engineering projects
+
+| Project | What you can inspect | Status |
+| --- | --- | --- |
+| [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X) | Python/FastAPI delay-estimation lab, quantile estimates, sensor fusion and browser object detection. [Demo](https://railai-sentinel-x.vercel.app) · [Model card](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/MODEL_CARD.md) · [CI](https://github.com/syedayaan110/RailAI-Sentinel-X/actions/workflows/ci.yml) | Synthetic research prototype; no operational railway validation |
+| [OPTIMUS](https://github.com/syedayaan110/OPTIMUS) | Local Python assistant with encrypted state, transaction rollback, permission previews and optional Ollama integration. [Quick start](https://github.com/syedayaan110/OPTIMUS#quick-start-on-windows) · [Test evidence](https://github.com/syedayaan110/OPTIMUS/blob/main/evidence/phase1.txt) · [Architecture](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/architecture.md) | Text prototype with saved regression evidence; Windows device acceptance pending; no Android client |
+
+### Try the projects
+
+- **RailAI:** change one journey input and compare the lower, median and upper estimates. See the [validation limits](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/SAFETY_AND_VALIDATION.md).
+- **OPTIMUS:** enter `task Revise Python && expense 45 tea`, then `undo`. Inspect the [regression cases](https://github.com/syedayaan110/OPTIMUS/blob/main/tests/test_brain.py) and [threat model](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/threat-model.md).
+
+## Skills and development
+
+- **Learning:** Python, HTML/CSS, Git, debugging, testing and ML evaluation.
+- **Tools used in portfolio prototypes:** FastAPI, NumPy, pandas, scikit-learn, TensorFlow.js, SQLite and Vercel.
+- **Research direction:** AURA, an early EEG-based brain–computer interface research idea. Initial goal: evaluate cross-session generalization using public EEG recordings. Not an implemented product.
+- **Beyond code:** photography, videography and university events.
+
+## Engineering transparency
+
+These projects are AI-assisted learning prototypes. Repository contents, test evidence and deployment links demonstrate the artifacts, not independent mastery of every component. Synthetic results, historical test runs and planned features are distinguished from real-world validation. Independent contributions and experiments should be documented as they are completed.
 
 <details>
-<summary>Earlier RailAI demos</summary>
+<summary>Illustrated profile and research roadmap</summary>
+
+<img src="assets/about-life.svg?v=3" width="100%" alt="Interests and hobbies">
+<img src="assets/stack.svg?v=3" width="100%" alt="Tools used in projects">
+<img src="assets/id-dashboard.svg?v=3" width="100%" alt="Illustrated developer identity">
+<img src="assets/research.svg" width="100%" alt="Research roadmap illustration">
+
+</details>
+
+<details>
+<summary>RailAI historical demos</summary>
 
 [V6.2 visual refresh](https://railai-sentinel-8gk0h2aur-ayaan-hasan.vercel.app) · [V6.1 original lab](https://railai-sentinel-frp0v8tda-ayaan-hasan.vercel.app)
 
 </details>
 
-### [OPTIMUS](https://github.com/syedayaan110/OPTIMUS)
-
-A local assistant for study planning and spending. Try `task Revise Python && expense 45 tea`. If a step fails, the text assistant rolls back the batch. Its regression suite checks 17 successful commands and three commands it should refuse.
-
-[Windows quick start](https://github.com/syedayaan110/OPTIMUS#quick-start-on-windows) · [Read the test cases](https://github.com/syedayaan110/OPTIMUS/blob/main/tests/test_brain.py) · [Run results](https://github.com/syedayaan110/OPTIMUS/blob/main/evidence/phase1.txt)
-
-## What I’m learning
-
-I’m working on model evaluation, testing and privacy in small applications. Outside code, I shoot photos and video at university events.
-
 <details>
-<summary>Tools, research interests and the illustrated profile</summary>
+<summary>GitHub activity and artwork</summary>
 
-<img src="assets/about-life.svg?v=3" width="100%" alt="Mission: applied AI, programming, AURA and BCI research. Hobbies: photography, videography, fitness and event management.">
+[Chart generator](scripts/contribution_city.py) · [Refresh history](https://github.com/syedayaan110/syedayaan110/actions/workflows/contribution-city.yml)
 
-<img src="assets/stack.svg?v=3" width="100%" alt="Animated technology orbit. Learning Python, HTML and CSS; project tools FastAPI, NumPy, Pandas, scikit-learn, TensorFlow.js, COCO-SSD, Git, GitHub and Vercel.">
-
-<img src="assets/id-dashboard.svg?v=3" width="100%" alt="Animated developer identity card and current research roadmap.">
-
-### Research interests
-
-<img src="assets/research.svg" width="100%" alt="Research roadmap">
-
-AURA is an early research idea. My first question is whether a decoder trained on public EEG recordings can generalise to a new session.
-
-</details>
-
-## Activity
-
-[How the chart is built](scripts/contribution_city.py) · [Refresh history](https://github.com/syedayaan110/syedayaan110/actions/workflows/contribution-city.yml)
-
-<img src="assets/contribution-city.svg" width="100%" alt="Isometric chart of GitHub contributions">
-
-<a href="https://github.com/syedayaan110?tab=repositories"><img src="assets/connect.svg?v=3" width="100%" alt="Explore Ayaan's GitHub repositories"></a>
-
-<div align="center">
+<img src="assets/contribution-city.svg" width="100%" alt="Isometric contribution chart">
+<a href="https://github.com/syedayaan110?tab=repositories"><img src="assets/connect.svg?v=3" width="100%" alt="Explore repositories"></a>
 <img src="https://raw.githubusercontent.com/syedayaan110/RailAI-Sentinel-X/main/assets/power-divider.svg" width="100%" alt="Seven Dragon Balls">
 
 <sub>Unofficial Dragon Ball-inspired fan theme · Build. Learn. Evolve.</sub>
-</div>
+
+</details>
