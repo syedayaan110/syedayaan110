@@ -13,7 +13,7 @@ First-year student learning Python, applied machine learning and reliable softwa
 | Project | What you can inspect | Status |
 | --- | --- | --- |
 | [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X) | Python/FastAPI delay-estimation lab, quantile estimates, sensor fusion and browser object detection. [Demo](https://railai-sentinel-x.vercel.app) · [Model card](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/MODEL_CARD.md) · [CI](https://github.com/syedayaan110/RailAI-Sentinel-X/actions/workflows/ci.yml) | Synthetic research prototype; no operational railway validation |
-| [OPTIMUS](https://github.com/syedayaan110/OPTIMUS) | Local Python assistant with encrypted state, transaction rollback, permission previews and optional Ollama integration. [Quick start](https://github.com/syedayaan110/OPTIMUS#quick-start-on-windows) · [Test evidence](https://github.com/syedayaan110/OPTIMUS/blob/main/evidence/phase1.txt) · [Architecture](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/architecture.md) | Text prototype with saved regression evidence; Windows device acceptance pending; no Android client |
+| [OPTIMUS](https://github.com/syedayaan110/OPTIMUS) | Local Python assistant with encrypted state, transaction rollback, permission previews and optional Ollama integration. [Quick start](https://github.com/syedayaan110/OPTIMUS#quick-start-on-windows) · [Test evidence](https://github.com/syedayaan110/OPTIMUS/blob/main/evidence/phase1.txt) · [Architecture](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/architecture.md) · [CI](https://github.com/syedayaan110/OPTIMUS/actions/workflows/ci.yml) | Text prototype with saved regression evidence; Windows device acceptance pending; no Android client |
 
 ### Try the projects
 
@@ -29,7 +29,7 @@ First-year student learning Python, applied machine learning and reliable softwa
 
 ## Engineering transparency
 
-These projects are AI-assisted learning prototypes. Repository contents, test evidence and deployment links demonstrate the artifacts, not independent mastery of every component. Synthetic results, historical test runs and planned features are distinguished from real-world validation. Independent contributions and experiments should be documented as they are completed.
+These projects are AI-assisted learning prototypes. Repository contents, test evidence and deployment links demonstrate the artifacts, not independent mastery of every component. Synthetic results, historical test runs and planned features are distinguished from real-world validation. Independent contributions and experiments should be documented as they are completed. See the [engineering log](ENGINEERING_LOG.md) for the evidence template.
 
 <details>
 <summary>Illustrated profile and research roadmap</summary>
