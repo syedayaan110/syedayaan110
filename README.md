@@ -24,6 +24,8 @@ I wanted a local assistant for study plans and everyday spending. OPTIMUS stores
 
 [See the output](https://github.com/syedayaan110/OPTIMUS/blob/main/evidence/offline-demo.txt) · [Run it locally](https://github.com/syedayaan110/OPTIMUS#try-a-failed-transaction) · [18 tests passed, 1 Windows-only skip](https://github.com/syedayaan110/OPTIMUS/actions/runs/49050002330) · [Windows setup](https://github.com/syedayaan110/OPTIMUS#quick-start-on-windows)
 
+[Windows and Android preview](https://github.com/syedayaan110/OPTIMUS/pull/1) · The [on-device classifier](https://github.com/syedayaan110/OPTIMUS/blob/4baf2d24b828753e05220058bd40e097c66d6ab7/app/training/README.md) recognised the intent of **7,903 of 8,853** held-out English, Hindi and Urdu text requests across seven categories.
+
 ## What I’m learning
 
 - **Python and ML** · Comparing baselines, checking model uncertainty and writing regression tests. Both prototypes use AI coding assistance. The [engineering log](ENGINEERING_LOG.md) explains the changes and how to reproduce them.
