@@ -10,6 +10,16 @@
 
 I'm studying computer science at Integral University. My main interests are Python, local assistants and machine learning.
 
+## New to my GitHub? Start here
+
+**[Complete beginner's guide to this portfolio](START_HERE.md)** — what GitHub is, which repository to open, how to try a demo, download code, run it and read the results.
+
+| Repository | Guided walkthrough |
+| --- | --- |
+| OPTIMUS | [Step-by-step tutorial](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/BEGINNER_GUIDE.md) |
+| RailAI Sentinel X | [Step-by-step tutorial](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BEGINNER_GUIDE.md) |
+| This portfolio | [Files, artwork and activity map explained](START_HERE.md#6-explore-this-profile-repository) |
+
 ## Featured projects
 
 ### [OPTIMUS](https://github.com/syedayaan110/OPTIMUS)

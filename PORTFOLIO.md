@@ -2,12 +2,15 @@
 
 [Profile](README.md) · [Résumé](Ayaan-Hasan-Resume.pdf) · [Engineering log](ENGINEERING_LOG.md)
 
+**New to GitHub or programming?** [Start with the visitor guide](START_HERE.md).
+
 ## Projects
 
 | | OPTIMUS | RailAI Sentinel X |
 | --- | --- | --- |
 | Scope | Local productivity and assistant experiments | Synthetic delay estimation and uncertainty |
 | Source | [Repository](https://github.com/syedayaan110/OPTIMUS) | [Repository](https://github.com/syedayaan110/RailAI-Sentinel-X) |
+| Beginner tutorial | [OPTIMUS](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/BEGINNER_GUIDE.md) | [RailAI](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BEGINNER_GUIDE.md) |
 | Setup | [Windows quickstart](https://github.com/syedayaan110/OPTIMUS#quick-start-on-windows) | [Quickstart](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/QUICKSTART.md) |
 | Design | [Architecture](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/architecture.md) | [Architecture](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/ARCHITECTURE.md) |
 | Evaluation | [Reviewer guide](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/reviewer-guide.md) | [Benchmarks](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BENCHMARKS.md) |
