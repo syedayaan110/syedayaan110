@@ -42,7 +42,14 @@ These are technologies present in my projects, not claims of advanced proficienc
 
 [Contribution history](https://github.com/syedayaan110) · [Profile activity workflow](https://github.com/syedayaan110/syedayaan110/actions/workflows/contribution-city.yml)
 
+<img src="assets/portfolio-stats.svg" width="100%" alt="GitHub contribution counts, current streak, public repositories, stars and language distribution">
+
+<details>
+<summary>Contribution city visualization</summary>
+
 <img src="assets/contribution-city.svg" width="100%" alt="GitHub contribution calendar and repository statistics">
+
+</details>
 
 <details>
 <summary>Creative work and Dragon Ball-inspired artwork</summary>
