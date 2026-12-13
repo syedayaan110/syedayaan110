@@ -8,7 +8,7 @@
 
 <img src="assets/developer-id-full-portrait.svg" width="100%" alt="Developer identity: Ayaan Hasan, B.Tech CSE AI and ML, Integral University, Lucknow, India; Python and applied ML; open to internships">
 
-I'm learning Python, building personal assistant prototypes and experimenting with machine learning. I'm interested in how models behave outside a demo.
+I'm studying computer science at Integral University. My main interests are Python, local assistants and machine learning.
 
 ## Featured projects
 
@@ -32,11 +32,11 @@ Our internal hackathon team project estimates railway delays using simulated jou
 
 **Results:** In five synthetic runs, linear regression had a mean absolute error of 4.29 min versus 4.44 min for the boosted median. Calibration improved interval coverage from 72.1% to 80.5%. [Reproduction steps](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BENCHMARKS.md#reproduce-the-comparison).
 
-[Review both projects in five minutes →](PORTFOLIO.md)
+[Project review guide](PORTFOLIO.md)
 
 <img src="assets/saiyan-divider.svg" width="100%" alt="Seven Dragon Balls section divider">
 
-## Technical toolkit
+## Project stack
 
 | Area | Technologies used in projects |
 | --- | --- |
@@ -46,13 +46,13 @@ Our internal hackathon team project estimates railway delays using simulated jou
 | Local models | Ollama · Qwen3 · llama.cpp (development experiments) |
 | Engineering | Git · GitHub Actions · pytest · unittest · Vercel |
 
-Tools used in projects; I'm still learning them.
+I'm still learning these tools.
 
 ## Current learning
 
 <img src="assets/training-arc.svg" width="100%" alt="Learning focus: Python foundations, applied ML evaluation and reliable systems">
 
-Currently studying Python, testing and local models. **AURA** is a research idea about multimodal human–AI interaction, not a released project.
+**AURA:** a research idea about multimodal human–AI interaction, not a released project.
 
 ## GitHub activity
 
@@ -65,7 +65,7 @@ Currently studying Python, testing and local models. **AURA** is a research idea
 Updated daily from GitHub. Bar height is square-root scaled; language shares are based on code bytes.
 
 <details>
-<summary>Original contribution city and creative archive</summary>
+<summary>Artwork and earlier contribution map</summary>
 
 <img src="assets/contribution-city.svg" width="100%" alt="Original contribution city">
 
