@@ -2,6 +2,14 @@
 
 [Back to the profile](README.md) · [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X) · [OPTIMUS](https://github.com/syedayaan110/OPTIMUS)
 
+## 13 December 2026 · Fitting Qwen3-4B on a modest computer
+
+I wanted to know whether using a larger model would make OPTIMUS more useful. On five short numeric questions, the earlier 0.5B model matched three answers exactly and the 4B model matched all five. The smaller model was faster. I kept the rule engine for tasks and spending, so recording a cup of tea never has to wait for a language model.
+
+On the same five prompts, switching off weight repacking in llama.cpp brought the largest sampled 4B process memory reading from **4,746 to 3,077 MiB**. The tradeoff showed up in a separate Thinking example, which took 134 seconds to deliver the first visible output. This was a Linux CPU experiment. My Windows laptop and Android device still need a field trial.
+
+[Setup](https://github.com/syedayaan110/OPTIMUS/blob/next/local-intelligence/docs/next/PROJECT_OVERVIEW.md) · [Measurements](https://github.com/syedayaan110/OPTIMUS/blob/next/local-intelligence/docs/next/PERFORMANCE_REPORT.md) · [Reproduce the results](https://github.com/syedayaan110/OPTIMUS/blob/next/local-intelligence/docs/next/TEST_REPORT.md) · [Review the branch](https://github.com/syedayaan110/OPTIMUS/pull/4)
+
 ## 13 December 2026 · Opening OPTIMUS for testing
 
 I wanted someone to try OPTIMUS before deciding whether it was worth installing. [The public notebook](https://optimus-ayaan.vercel.app/) uses the Windows notebook’s command engine and intent classifier. Its sample entries disappear on refresh. I keep that environment separate from persistent records and device control.

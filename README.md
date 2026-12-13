@@ -18,6 +18,8 @@ Try the prefilled command. It adds Python revision to the task list, records ₹
 
 **What I’m working on now** &nbsp; Faster offline answers, more reliable voice controls and safer sync between Windows and Android. The [native builds](https://github.com/syedayaan110/OPTIMUS/pull/1) are experimental. The [engineering log](ENGINEERING_LOG.md) covers test results, failed attempts and what I still need to check.
 
+[My 0.5 local workspace](https://github.com/syedayaan110/OPTIMUS/pull/4) · [Qwen3-4B results](https://github.com/syedayaan110/OPTIMUS/blob/next/local-intelligence/docs/next/PERFORMANCE_REPORT.md) · [Download development source](https://github.com/syedayaan110/OPTIMUS/archive/refs/heads/next/local-intelligence.zip)
+
 [Run the local Python edition](https://github.com/syedayaan110/OPTIMUS#quick-start-on-windows) · [Test what happens when a command fails](https://github.com/syedayaan110/OPTIMUS#try-a-failed-transaction) · [Reproduce the classifier evaluation](https://github.com/syedayaan110/OPTIMUS/blob/1fb165c2b2ce718ae0a60b563b84d1eddc7f04e5/app/training/README.md)
 
 ### [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X) &nbsp; [![RailAI tests](https://github.com/syedayaan110/RailAI-Sentinel-X/actions/workflows/ci.yml/badge.svg)](https://github.com/syedayaan110/RailAI-Sentinel-X/actions/workflows/ci.yml)
