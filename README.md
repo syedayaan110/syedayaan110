@@ -1,82 +1,64 @@
-<p align="center"><img src="assets/saiyan-ascension.svg" width="100%" alt="Ayaan Hasan, Ultra Instinct inspired developer portfolio"></p>
+<p align="center"><img src="assets/saiyan-ascension.svg" width="100%" alt="Ayaan Hasan — Ultra Instinct-inspired developer portfolio"></p>
 
 <h1 align="center">Syed Mohammad Ayaan Hasan</h1>
+<p align="center"><strong>Computer Science undergraduate · AI &amp; Machine Learning</strong><br>Integral University, Lucknow, India</p>
+<p align="center">Open to Python, applied ML and software engineering internships.</p>
+<p align="center"><a href="Ayaan-Hasan-Resume.pdf"><strong>Résumé</strong></a> · <a href="https://www.linkedin.com/in/syed-ayaan-a8a918418/"><strong>LinkedIn</strong></a> · <a href="PORTFOLIO.md"><strong>Project index</strong></a> · <a href="ENGINEERING_LOG.md">Engineering log</a></p>
 
-<p align="center"><strong>B.Tech CSE (AI &amp; ML) student · Integral University, Lucknow</strong><br>Open to Python, applied ML and software engineering internships.</p>
+## About
 
-<p align="center"><a href="https://www.linkedin.com/in/syed-ayaan-a8a918418/">LinkedIn</a> · <a href="Ayaan-Hasan-Resume.pdf">Résumé</a> · <a href="ENGINEERING_LOG.md">Engineering log</a> · <a href="https://github.com/syedayaan110?tab=repositories">Repositories</a></p>
+I am a computer science student exploring practical AI systems, local inference and reproducible machine-learning experiments. I am building my Python foundations while learning to evaluate models, test software and document technical decisions.
 
-## 01 · Developer identity
+## Featured projects
 
-I am a computer science student interested in practical AI systems and applied machine learning. I want to understand how models behave, how software fails and how to turn a prototype into something people can test.
+| Project | What it demonstrates | Start here |
+| --- | --- | --- |
+| **[OPTIMUS](https://github.com/syedayaan110/OPTIMUS)** | Local productivity, structured actions, encrypted state, undo and optional LLM integration. Chat 2.0 and experimental Android preview. | [Demo](https://optimus-chat.vercel.app) · [Documentation](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/INDEX.md) · [CI](https://github.com/syedayaan110/OPTIMUS/actions/workflows/ci.yml) |
+| **[RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X)** | Synthetic delay estimation and prediction-interval calibration; internal hackathon team project. Not operationally validated. | [Demo](https://railai-sentinel-x.vercel.app) · [Benchmarks](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BENCHMARKS.md) · [CI](https://github.com/syedayaan110/RailAI-Sentinel-X/actions/workflows/ci.yml) |
 
-Outside code, I photograph and film university sports and events. Dragon Ball's training arcs inspire the visual identity here: consistent practice, not imaginary power levels.
+### Engineering evidence
 
-## 02 · Featured projects
-
-### [OPTIMUS](https://github.com/syedayaan110/OPTIMUS)
-
-[![OPTIMUS CI](https://github.com/syedayaan110/OPTIMUS/actions/workflows/ci.yml/badge.svg)](https://github.com/syedayaan110/OPTIMUS/actions/workflows/ci.yml)
-
-Personal assistant prototype with structured tasks, notes, expenses, encrypted local memory, rollback and optional local models. Chat 2.0 is separate from desktop automation; the Android build is experimental.
-
-**Explore:** [Chat 2.0](https://optimus-chat.vercel.app) · [Windows setup](https://github.com/syedayaan110/OPTIMUS#quick-start-on-windows) · [Architecture](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/architecture.md) · [Android preview](https://github.com/syedayaan110/OPTIMUS/releases/tag/android-v0.5.0-preview1)
-
-### [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X)
-
-[![RailAI CI](https://github.com/syedayaan110/RailAI-Sentinel-X/actions/workflows/ci.yml/badge.svg)](https://github.com/syedayaan110/RailAI-Sentinel-X/actions/workflows/ci.yml)
-
-Internal hackathon team project exploring synthetic railway delay prediction and uncertainty. In five synthetic runs, linear regression beat the boosted median (4.29 vs 4.44 min MAE); interval calibration raised held-out coverage from 72.1% to 80.5%. Real-world railway performance is unverified.
-
-**Explore:** [Demo](https://railai-sentinel-x.vercel.app) · [Benchmarks](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BENCHMARKS.md) · [Model card](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/MODEL_CARD.md)
+- **OPTIMUS:** [transaction rollback demonstration](https://github.com/syedayaan110/OPTIMUS#try-a-failed-transaction) and [threat model](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/threat-model.md). Physical Windows device validation is pending.
+- **RailAI:** five synthetic runs gave 4.29 min linear-regression MAE vs 4.44 min boosted-median MAE; calibrated interval coverage rose from 72.1% to 80.5%. [Reproduce the experiment](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BENCHMARKS.md#reproduce-the-comparison). No claim of real railway performance.
+- [Portfolio reviewer guide](PORTFOLIO.md) — source, tests, setup, limitations and credits in one place.
 
 <img src="assets/saiyan-divider.svg" width="100%" alt="Seven Dragon Balls section divider">
 
-## 03 · Technology arsenal
+## Technical toolkit
 
 | Area | Technologies used in projects |
 | --- | --- |
 | Languages | Python · JavaScript · HTML · CSS |
 | ML and data | scikit-learn · NumPy · pandas · TensorFlow.js |
-| APIs and storage | FastAPI · Node.js · SQLite |
-| Local models | Ollama · Qwen3 · llama.cpp (development experiments) |
+| Backend and storage | FastAPI · Node.js · SQLite |
+| Local AI | Ollama · Qwen3 · llama.cpp (development experiments) |
 | Engineering | Git · GitHub Actions · pytest · unittest · Vercel |
 
-Project stack, not a claim of mastery.
+The table describes project technologies, not independently assessed proficiency.
 
-## 04 · Training arc
+## Current learning
 
-<img src="assets/training-arc.svg" width="100%" alt="Learning focus: Python foundations, reproducible ML, reliable local AI systems">
+<img src="assets/training-arc.svg" width="100%" alt="Learning focus: Python foundations, applied ML evaluation and reliable systems">
 
-- **AURA:** early-stage research interest in multimodal human–AI interaction.
-- **Engineering log:** [experiments, observations and reproduction steps](ENGINEERING_LOG.md).
+Python practice, software testing, reliable local inference and reproducible ML. **AURA** is an early research interest in multimodal human–AI interaction, not a released project.
 
-## 05 · GitHub activity
+## GitHub activity
 
-<img src="assets/portfolio-stats.svg" width="100%" alt="GitHub statistics and language distribution">
+<img src="assets/portfolio-stats.svg" width="100%" alt="GitHub activity, streak, stars and language distribution">
+
+[Activity workflow](https://github.com/syedayaan110/syedayaan110/actions/workflows/contribution-city.yml) · [All repositories](https://github.com/syedayaan110?tab=repositories)
 
 <details>
-<summary>Contribution city and activity workflow</summary>
+<summary>Contribution city, creative work and fan artwork</summary>
 
-<img src="assets/contribution-city.svg" width="100%" alt="GitHub contribution city">
+<img src="assets/contribution-city.svg" width="100%" alt="Contribution city">
 
-[Activity workflow](https://github.com/syedayaan110/syedayaan110/actions/workflows/contribution-city.yml)
+I also photograph and film university sports and events. The unofficial Dragon Ball-inspired theme reflects my interest in consistent practice and growth. [Artwork archive](assets/README.md) · [Earlier profile](README-previous.md).
 
 </details>
 
-## 06 · Project credits
+## Project credits
 
-OPTIMUS and RailAI use AI coding assistance. RailAI was a team project; I coordinated responsibilities during the internal hackathon round. See the [engineering log](ENGINEERING_LOG.md) and individual repositories for implementation details, attribution and limitations.
+Both engineering projects use AI coding assistance. RailAI was a team effort; my role during the internal hackathon was coordinating team responsibilities and communication. See the [engineering log](ENGINEERING_LOG.md) and project documentation for development context.
 
-<details>
-<summary>Original fan artwork and profile archive</summary>
-
-<img src="assets/hero.svg" width="100%" alt="Earlier Dragon Ball-inspired profile artwork">
-
-[Original illustrated profile](README-previous.md)
-
-</details>
-
-<img src="assets/saiyan-divider.svg" width="100%" alt="Seven Dragon Balls">
-
-<p align="center"><strong>Build. Learn. Evolve.</strong><br><a href="https://www.linkedin.com/in/syed-ayaan-a8a918418/">Connect on LinkedIn</a><br><sub>Unofficial Dragon Ball-inspired fan theme.</sub></p>
+<p align="center"><strong>Build. Learn. Evolve.</strong><br><a href="https://www.linkedin.com/in/syed-ayaan-a8a918418/">Connect on LinkedIn</a></p>
