@@ -7,6 +7,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/portfolio_stats.py'
+      - 'scripts/contribution_map_3d.py'
       - '.github/workflows/contribution-city.yml'
 permissions:
   contents: write
@@ -22,6 +23,8 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/contribution_city.py
+      - name: Render and test 3D contribution map
+        run: python3 scripts/contribution_map_3d.py
       - name: Generate portfolio statistics
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -30,6 +33,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/contribution-city.svg assets/portfolio-stats.svg
+          git add assets/contribution-city.svg assets/portfolio-stats.svg assets/contribution-map-3d.svg
           git diff --cached --quiet || git commit -m "Refresh profile activity"
           git push

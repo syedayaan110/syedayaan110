@@ -6,6 +6,8 @@
 | --- | --- |
 | [saiyan-ascension.svg](saiyan-ascension.svg) | Active Ultra Instinct-inspired header |
 | [saiyan-divider.svg](saiyan-divider.svg) | Active seven-orb divider |
+| [developer-id.svg](developer-id.svg) | Public developer identity card |
+| [contribution-map-3d.svg](contribution-map-3d.svg) | Isometric contribution calendar generated from the existing GitHub snapshot |
 | [training-arc.svg](training-arc.svg) | Active learning goals |
 | [portfolio-stats.svg](portfolio-stats.svg) | Generated activity and languages |
 | [contribution-city.svg](contribution-city.svg) | Generated contribution visualization |
