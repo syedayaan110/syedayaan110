@@ -2,6 +2,16 @@
 
 [Back to the profile](README.md) · [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X) · [OPTIMUS](https://github.com/syedayaan110/OPTIMUS)
 
+## 13 December 2026 · Opening OPTIMUS for testing
+
+I wanted someone to try OPTIMUS before deciding whether it was worth installing. [The public notebook](https://optimus-ayaan.vercel.app/) uses the Windows notebook’s command engine and intent classifier. Its sample entries disappear on refresh. I keep that environment separate from persistent records and device control.
+
+**What passed.** Chromium ran the same scenario at widths of 360, 390, 820 and 1,344 pixels. It checked the plan before saving, the running total, undo, a refused batch, note lookup and reset. I also rechecked the seven-category classifier on 8,853 held-out English, Hindi and Urdu requests. Java and JavaScript each got 7,903 right, with no disagreement between them. The 89.27% result is about text classification alone.
+
+**Where I still need evidence.** The Android emulator timed out during a full chat test. Getting two tokens from a separate arithmetic probe took about a minute. I want to measure load time and time to first useful answer separately on real hardware before recommending an install.
+
+[Browser test code](https://github.com/syedayaan110/OPTIMUS/blob/1fb165c2b2ce718ae0a60b563b84d1eddc7f04e5/demo/test_public.py) · [Device results](https://github.com/syedayaan110/OPTIMUS/blob/1fb165c2b2ce718ae0a60b563b84d1eddc7f04e5/app/VERIFICATION.md) · [Tell me what happened](https://github.com/syedayaan110/OPTIMUS/issues/2)
+
 ## 13 December 2026 · RailAI
 
 **Can a simple model predict the delay just as well?** The comparison fits three predictors on the same 3,120 simulated journeys per run. It reserves 1,300 rows for interval calibration and 780 for evaluation.
