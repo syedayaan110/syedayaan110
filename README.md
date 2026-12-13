@@ -8,7 +8,7 @@
 
 <img src="assets/developer-id-full-portrait.svg" width="100%" alt="Developer identity: Ayaan Hasan, B.Tech CSE AI and ML, Integral University, Lucknow, India; Python and applied ML; open to internships">
 
-I'm a computer science student exploring practical AI systems, local inference and reproducible machine-learning experiments. I'm strengthening my Python foundations and learning to evaluate models, test software and document technical decisions.
+I'm learning Python, building personal assistant prototypes and experimenting with machine learning. I'm interested in how models behave outside a demo.
 
 ## Featured projects
 
@@ -16,21 +16,21 @@ I'm a computer science student exploring practical AI systems, local inference a
 
 [![OPTIMUS CI](https://github.com/syedayaan110/OPTIMUS/actions/workflows/ci.yml/badge.svg)](https://github.com/syedayaan110/OPTIMUS/actions/workflows/ci.yml)
 
-Personal assistant prototype with structured productivity commands, encrypted state, undo and optional local models. Includes a separate Chat 2.0 interface and experimental Android preview.
+A personal assistant for tasks, notes and expenses, with encrypted local storage and undo. Also includes a separate chat interface and an experimental Android build.
 
 **Explore:** [Chat 2.0](https://optimus-chat.vercel.app) · [Quickstart](https://github.com/syedayaan110/OPTIMUS#quick-start-on-windows) · [Documentation](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/INDEX.md) · [Android preview](https://github.com/syedayaan110/OPTIMUS/releases/tag/android-v0.5.0-preview1)
 
-**Engineering evidence:** [Transaction rollback demo](https://github.com/syedayaan110/OPTIMUS#try-a-failed-transaction) · [Threat model](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/threat-model.md). Physical Windows device validation remains pending.
+**Try it:** [Transaction rollback demo](https://github.com/syedayaan110/OPTIMUS#try-a-failed-transaction) · [Threat model](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/threat-model.md). Physical Windows device validation remains pending.
 
 ### [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X)
 
 [![RailAI CI](https://github.com/syedayaan110/RailAI-Sentinel-X/actions/workflows/ci.yml/badge.svg)](https://github.com/syedayaan110/RailAI-Sentinel-X/actions/workflows/ci.yml)
 
-Internal hackathon team project exploring synthetic railway delay estimation and prediction uncertainty. Not validated for operational railway use.
+Our internal hackathon team project estimates railway delays using simulated journeys. It is not validated for operational use.
 
 **Explore:** [Demo](https://railai-sentinel-x.vercel.app) · [Quickstart](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/QUICKSTART.md) · [Benchmarks](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BENCHMARKS.md) · [Model card](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/MODEL_CARD.md)
 
-**Engineering evidence:** Across five synthetic runs, linear regression achieved 4.29 min MAE compared with 4.44 min for the boosted median; calibrated held-out interval coverage increased from 72.1% to 80.5%. [Reproduction steps](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BENCHMARKS.md#reproduce-the-comparison).
+**Results:** In five synthetic runs, linear regression had a mean absolute error of 4.29 min versus 4.44 min for the boosted median. Calibration improved interval coverage from 72.1% to 80.5%. [Reproduction steps](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BENCHMARKS.md#reproduce-the-comparison).
 
 [Review both projects in five minutes →](PORTFOLIO.md)
 
@@ -46,13 +46,13 @@ Internal hackathon team project exploring synthetic railway delay estimation and
 | Local models | Ollama · Qwen3 · llama.cpp (development experiments) |
 | Engineering | Git · GitHub Actions · pytest · unittest · Vercel |
 
-Project technologies, not independently assessed proficiency.
+Tools used in projects; I'm still learning them.
 
 ## Current learning
 
 <img src="assets/training-arc.svg" width="100%" alt="Learning focus: Python foundations, applied ML evaluation and reliable systems">
 
-Python practice, software testing, reliable local inference and reproducible ML. **AURA** is an early research interest in multimodal human–AI interaction, not a released project.
+Currently studying Python, testing and local models. **AURA** is a research idea about multimodal human–AI interaction, not a released project.
 
 ## GitHub activity
 
@@ -62,7 +62,7 @@ Python practice, software testing, reliable local inference and reproducible ML.
 
 [Map generator](scripts/contribution_map_3d.py) · [Daily refresh workflow](https://github.com/syedayaan110/syedayaan110/actions/workflows/contribution-city.yml) · [All repositories](https://github.com/syedayaan110?tab=repositories)
 
-The calendar is generated from GitHub contribution data. Height is square-root scaled, with color bands showing daily activity. Language statistics measure repository code bytes, not proficiency.
+Updated daily from GitHub. Bar height is square-root scaled; language shares are based on code bytes.
 
 <details>
 <summary>Original contribution city and creative archive</summary>
@@ -75,7 +75,7 @@ I also photograph and film university sports and events. [Artwork archive](asset
 
 ## Project credits
 
-Both engineering projects use AI coding assistance. RailAI was a team effort; I coordinated team responsibilities and communication during the internal hackathon. [Engineering log](ENGINEERING_LOG.md) · [Reviewer guide](PORTFOLIO.md).
+Both projects use AI coding assistance. I coordinated the RailAI hackathon team. [Engineering log](ENGINEERING_LOG.md) · [Reviewer guide](PORTFOLIO.md).
 
 <img src="assets/saiyan-divider.svg" width="100%" alt="Seven Dragon Balls">
 
