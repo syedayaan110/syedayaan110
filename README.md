@@ -6,7 +6,7 @@
 
 ## Developer identity
 
-<img src="assets/developer-id.svg" width="100%" alt="Developer identity: Ayaan Hasan, B.Tech CSE AI and ML, Integral University, Lucknow, India; Python and applied ML; open to internships">
+<img src="assets/developer-id-full-portrait.svg" width="100%" alt="Developer identity: Ayaan Hasan, B.Tech CSE AI and ML, Integral University, Lucknow, India; Python and applied ML; open to internships">
 
 I'm a computer science student exploring practical AI systems, local inference and reproducible machine-learning experiments. I'm strengthening my Python foundations and learning to evaluate models, test software and document technical decisions.
 
