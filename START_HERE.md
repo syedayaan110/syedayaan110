@@ -25,7 +25,7 @@ GitHub is a website where developers keep code, documentation and a record of ch
 | Repository | In everyday language | Best first step |
 | --- | --- | --- |
 | [OPTIMUS](https://github.com/syedayaan110/OPTIMUS) | A personal assistant for tasks, notes, expenses and optional chat. | [Beginner guide](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/BEGINNER_GUIDE.md) |
-| [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X) | A research experiment estimating train delays from simulated journeys. | [Beginner guide](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BEGINNER_GUIDE.md) |
+| [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X) | A passenger app for following Indian trains, checking delays and estimating the next arrival. | [Beginner guide](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BEGINNER_GUIDE.md) |
 | [syedayaan110](https://github.com/syedayaan110/syedayaan110) | This portfolio, visual assets, links and automated activity reports. | [Explore the profile repository](#6-explore-this-profile-repository) |
 
 AURA is an early research interest, not an available public project in this index.
@@ -35,10 +35,18 @@ AURA is an early research interest, not an available public project in this inde
 1. Open either project's repository from the table above.
 2. Scroll to the README and read what the project does and does not do.
 3. Open the linked beginner guide.
-4. Try a browser demo if available. OPTIMUS has a [historical notebook demo](https://optimus-ayaan.vercel.app/) and a separate [Chat 2.0 interface](https://optimus-chat.vercel.app). RailAI has a [research demo](https://railai-sentinel-x.vercel.app). Hosted demos may differ from the current source.
+4. Try a browser demo if available. OPTIMUS has a [historical notebook demo](https://optimus-ayaan.vercel.app/) and a separate [Chat 2.0 interface](https://optimus-chat.vercel.app). Open the [RailAI passenger tracker](https://railai-sentinel-x.vercel.app/) to follow the example below.
 5. Open Actions to inspect recent test results. Click a run, then a job to see details. A green check means those checks succeeded, not that every possible feature was tested.
 
 No API key, camera permission or real personal data is necessary for the basic walkthroughs. Use fictional inputs; never post credentials in public issues.
+
+### Follow your first train
+
+1. Start with the trip marked **Sample data**. Find **Gwalior Jn** on the station list. The train is due at **09:08** and expected at **09:20**. That makes the estimate 12 minutes late.
+2. Select **History**, enter **12002** and press **Load history**. Choose **LAR · Lalitpur** and **30 days**. The 29 reports up to 1 September 2026 show a median delay of **17 minutes**. That’s the middle value when you sort the delays.
+3. To look up a train for your journey, search by train number. For an overnight service, use the date the train left its first station. Check the report time and confirm any travel changes with the railway.
+
+The [illustrated guide](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BEGINNER_GUIDE.md) explains each screen. The website works on a phone. An optional [Android 11+ preview](https://github.com/syedayaan110/RailAI-Sentinel-X/releases/tag/v7.0.0) adds a native ride screen. You can skip location access unless you want to measure movement.
 
 ## 4. Download and run code
 
@@ -55,14 +63,14 @@ If you want to run a project locally, open its beginner guide first. The project
 | Project | Recommended starting environment | First local exercise |
 | --- | --- | --- |
 | OPTIMUS | Python 3.11, Windows PowerShell (portable tests also documented) | Run the disposable task/expense/undo demo |
-| RailAI | Python 3.12, Windows/macOS/Linux | Start local server and submit a fictional journey |
+| RailAI | Python 3.12, Windows/macOS/Linux | Start the server and repeat the 12002 history lookup |
 
 ## 5. Read the code without getting lost
 
 Don't start by reading every file. Start with an input and follow it through the program.
 
 - OPTIMUS: [command entry](https://github.com/syedayaan110/OPTIMUS/blob/main/optimus/__main__.py) → [demo](https://github.com/syedayaan110/OPTIMUS/blob/main/scripts/demo.py) → [core execution](https://github.com/syedayaan110/OPTIMUS/blob/main/optimus/core.py) → [storage](https://github.com/syedayaan110/OPTIMUS/blob/main/optimus/store.py).
-- RailAI: [browser interface](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/public/index.html) → [API](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/app.py) → [prediction service](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/src/sentinelx/service.py) → [delay model](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/src/sentinelx/delay_model.py).
+- Follow a RailAI search from the [browser](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/public/tracker/tracker.js) through the [API](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/app.py) to the [RailRadar adapter](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/src/sentinelx/live.py). See the [passenger model](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/src/sentinelx/passenger.py) for the separate forecast.
 
 The project guides explain each step, show examples and link to test cases. See [portfolio reviewer guide](PORTFOLIO.md) for a side-by-side technical review and [engineering log](ENGINEERING_LOG.md) for decisions and unfinished work.
 
@@ -93,7 +101,7 @@ The Dragon Ball-inspired artwork is an unofficial fan theme. The identity card u
 ## 7. Review the evidence and limitations
 
 - OPTIMUS: test the reversible command workflow. Real Android and Windows device validation is not fully established; conversational output is not verified autonomous execution.
-- RailAI: inspect the simulated benchmark and model status. The results do not establish performance on real railway operations, and the camera demo is not safety-rated.
+- Compare the [RailAI historical results](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BENCHMARKS.md) with the [model in the app](https://railai-sentinel-x.vercel.app/api/v7/model). The 92 selected services cannot establish performance across India. Live reports depend on the provider. Temporary storage can lose corrections learned from later arrivals. The [older lab](https://railai-sentinel-x.vercel.app/lab) uses simulated journeys.
 - Both projects use AI coding assistance. RailAI was a team project, with my role during the internal hackathon involving coordination and communication. See the project credits and [review guide](PORTFOLIO.md).
 
 ## 8. Give feedback or contact me

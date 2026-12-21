@@ -8,7 +8,7 @@
 
 | | OPTIMUS | RailAI Sentinel X |
 | --- | --- | --- |
-| Scope | Local productivity and assistant experiments | Synthetic delay estimation and uncertainty |
+| Scope | Local productivity and assistant experiments | Indian train tracking, station history and next-stop forecasts |
 | Source | [Repository](https://github.com/syedayaan110/OPTIMUS) | [Repository](https://github.com/syedayaan110/RailAI-Sentinel-X) |
 | Beginner tutorial | [OPTIMUS](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/BEGINNER_GUIDE.md) | [RailAI](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BEGINNER_GUIDE.md) |
 | Setup | [Windows quickstart](https://github.com/syedayaan110/OPTIMUS#quick-start-on-windows) | [Quickstart](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/QUICKSTART.md) |
@@ -21,10 +21,20 @@
 
 1. Open either project's README and read its scope and limitations.
 2. Review its test workflow and architecture.
-3. For OPTIMUS, try the disposable transaction demo. For RailAI, reproduce the synthetic comparison.
+3. For OPTIMUS, try the disposable transaction demo. For RailAI, [check a sample trip and a forecast](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/REVIEWER_GUIDE.md).
 4. Read the engineering log for decisions and unresolved work.
 
-The public demos and experimental builds are distinct from the default-branch source; consult their respective documentation. Both projects use AI coding assistance. RailAI is a team project with Ayaan Hasan coordinating responsibilities in the internal hackathon round. No independent authorship or production-readiness claim is made.
+## RailAI Sentinel X 7.0
+
+[Try the web app](https://railai-sentinel-x.vercel.app/) · [Download the Android preview](https://github.com/syedayaan110/RailAI-Sentinel-X/releases/tag/v7.0.0) · [Rebuild the model](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/DATASETS.md)
+
+A passenger can check the last reported station, look up the typical delay there and see a separate forecast after the train departs. The web app labels sample and saved trips. Live results depend on RailRadar’s shared quota.
+
+The model learned from earlier journeys and was tested on 185,240 legs from 2026. Carrying the delay forward gave a mean absolute error of 9.32 minutes. LightGBM reduced it to 6.68 minutes. These figures describe selected historical services. The [research lab](https://railai-sentinel-x.vercel.app/lab) keeps the earlier simulations separate. Physical Android testing is still pending.
+
+## Credits
+
+Both projects use AI coding assistance. RailAI began as a team project. I coordinated responsibilities and communication during the internal hackathon round.
 
 ## Portfolio maintenance
 

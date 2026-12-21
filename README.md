@@ -36,11 +36,13 @@ A personal assistant for tasks, notes and expenses, with encrypted local storage
 
 [![RailAI CI](https://github.com/syedayaan110/RailAI-Sentinel-X/actions/workflows/ci.yml/badge.svg)](https://github.com/syedayaan110/RailAI-Sentinel-X/actions/workflows/ci.yml)
 
-Our internal hackathon team project estimates railway delays using simulated journeys. It is not validated for operational use.
+RailAI began as our internal hackathon team project. Passengers can now follow an Indian train on a map, check its latest RailRadar report, and compare the next arrival with a machine learning estimate. There’s also a phone speedometer for the ride.
 
-**Explore:** [Demo](https://railai-sentinel-x.vercel.app) · [Quickstart](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/QUICKSTART.md) · [Benchmarks](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BENCHMARKS.md) · [Model card](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/MODEL_CARD.md)
+[Open the tracker](https://railai-sentinel-x.vercel.app/) · [Beginner walkthrough](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BEGINNER_GUIDE.md) · [Android preview](https://github.com/syedayaan110/RailAI-Sentinel-X/releases/tag/v7.0.0) · [How it works](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/ARCHITECTURE.md)
 
-**Results:** In five synthetic runs, linear regression had a mean absolute error of 4.29 min versus 4.44 min for the boosted median. Calibration improved interval coverage from 72.1% to 80.5%. [Reproduction steps](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BENCHMARKS.md#reproduce-the-comparison).
+**Try it without a live lookup.** Open **History**, load train **12002** and choose **LAR · Lalitpur** to see how its arrival times varied.
+
+**How close were the forecasts?** On 185,240 archived trips between consecutive stops, the LightGBM model missed the next arrival by **6.68 minutes** on average. Assuming the delay stayed the same gave **9.32 minutes**. [See the comparison](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BENCHMARKS.md) and [limits of the 92-train archive](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/MODEL_CARD.md).
 
 [Project review guide](PORTFOLIO.md)
 
@@ -50,8 +52,8 @@ Our internal hackathon team project estimates railway delays using simulated jou
 
 | Area | Technologies used in projects |
 | --- | --- |
-| Languages | Python · JavaScript · HTML · CSS |
-| ML and data | scikit-learn · NumPy · pandas · TensorFlow.js |
+| Languages | Python · JavaScript · Java · HTML · CSS |
+| ML and data | LightGBM · scikit-learn · NumPy · pandas · TensorFlow.js |
 | Backend and storage | FastAPI · Node.js · SQLite |
 | Local models | Ollama · Qwen3 · llama.cpp (development experiments) |
 | Engineering | Git · GitHub Actions · pytest · unittest · Vercel |

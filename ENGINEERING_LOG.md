@@ -2,6 +2,16 @@
 
 [Back to the profile](README.md) · [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X) · [OPTIMUS](https://github.com/syedayaan110/OPTIMUS)
 
+## 21 December 2026 · RailAI passenger tracker
+
+**If a train leaves late, how much of that delay will it carry to the next station?** RailAI 7 uses the departure report and scheduled journey details to estimate how the delay will change. The app shows the provider’s report and the model’s estimate separately.
+
+The training pipeline checked 2,361,646 records from 92 selected services. It retained 1,109,088 eligible legs for development and evaluation. On 185,240 later legs reserved for testing, carrying the departure delay forward missed by 9.32 minutes on average. The deployed LightGBM model missed by 6.68 minutes. XGBoost reached 6.49 minutes in an offline experiment. The app uses a compact model chosen on validation data.
+
+Local checks passed for 59 Python tests and 8 JavaScript tests. The Android package passed signature and alignment checks. GPS, cellular readings and battery use still need testing on a real journey. The public deployment shares a free provider quota and has temporary storage for learning from later reports.
+
+[Try a train](https://railai-sentinel-x.vercel.app/) · [Release and Android preview](https://github.com/syedayaan110/RailAI-Sentinel-X/releases/tag/v7.0.0) · [Archive and exclusions](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/DATASETS.md) · [Results](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BENCHMARKS.md) · [Review guide](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/REVIEWER_GUIDE.md)
+
 ## 13 December 2026 · Fitting Qwen3-4B on a modest computer
 
 I wanted to know whether using a larger model would make OPTIMUS more useful. On five short numeric questions, the earlier 0.5B model matched three answers exactly and the 4B model matched all five. The smaller model was faster. I kept the rule engine for tasks and spending, so recording a cup of tea never has to wait for a language model.
@@ -20,7 +30,7 @@ I wanted someone to try OPTIMUS before deciding whether it was worth installing.
 
 [Browser test code](https://github.com/syedayaan110/OPTIMUS/blob/1fb165c2b2ce718ae0a60b563b84d1eddc7f04e5/demo/test_public.py) · [Device results](https://github.com/syedayaan110/OPTIMUS/blob/1fb165c2b2ce718ae0a60b563b84d1eddc7f04e5/app/VERIFICATION.md) · [Tell me what happened](https://github.com/syedayaan110/OPTIMUS/issues/2)
 
-## 13 December 2026 · RailAI
+## 13 December 2026 · RailAI simulation lab
 
 **Can a simple model predict the delay just as well?** The comparison fits three predictors on the same 3,120 simulated journeys per run. It reserves 1,300 rows for interval calibration and 780 for evaluation.
 

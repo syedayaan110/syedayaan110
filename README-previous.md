@@ -1,5 +1,7 @@
 # Syed Mohammad Ayaan Hasan
 
+> **Archived profile** · See the [current profile](README.md) for the RailAI passenger app and release links.
+
 **Open to Python, applied ML and software engineering internships** · Lucknow, India
 
 [LinkedIn](https://www.linkedin.com/in/syed-ayaan-a8a918418/) &nbsp; · &nbsp; [One-page résumé](Ayaan-Hasan-Resume.pdf) &nbsp; · &nbsp; [Engineering log](ENGINEERING_LOG.md) &nbsp; · &nbsp; [Repositories](https://github.com/syedayaan110?tab=repositories)
