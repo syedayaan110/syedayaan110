@@ -24,7 +24,7 @@ GitHub is a website where developers keep code, documentation and a record of ch
 
 | Repository | In everyday language | Best first step |
 | --- | --- | --- |
-| [OPTIMUS](https://github.com/syedayaan110/OPTIMUS) | A personal assistant for tasks, notes, expenses and optional chat. | [Beginner guide](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/BEGINNER_GUIDE.md) |
+| [OPTIMUS](https://optimus-chat.vercel.app) | AI chat, web research, planning and reminders. | [Beginner guide](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/BEGINNER_GUIDE.md) |
 | [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X) | A passenger app for following Indian trains, checking delays and estimating the next arrival. | [Beginner guide](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BEGINNER_GUIDE.md) |
 | [syedayaan110](https://github.com/syedayaan110/syedayaan110) | This portfolio, visual assets, links and automated activity reports. | [Explore the profile repository](#6-explore-this-profile-repository) |
 
@@ -35,7 +35,7 @@ AURA is an early research interest, not an available public project in this inde
 1. Open either project's repository from the table above.
 2. Scroll to the README and read what the project does and does not do.
 3. Open the linked beginner guide.
-4. Try a browser demo if available. OPTIMUS has a [historical notebook demo](https://optimus-ayaan.vercel.app/) and a separate [Chat 2.0 interface](https://optimus-chat.vercel.app). Open the [RailAI passenger tracker](https://railai-sentinel-x.vercel.app/) to follow the example below.
+4. Open [OPTIMUS](https://optimus-chat.vercel.app) to ask a question or try a live search. Open the [RailAI passenger tracker](https://railai-sentinel-x.vercel.app/) to follow the example below.
 5. Open Actions to inspect recent test results. Click a run, then a job to see details. A green check means those checks succeeded, not that every possible feature was tested.
 
 No API key, camera permission or real personal data is necessary for the basic walkthroughs. Use fictional inputs; never post credentials in public issues.

@@ -6,7 +6,7 @@
 
 ## Projects
 
-| | OPTIMUS | RailAI Sentinel X |
+| | [OPTIMUS](https://optimus-chat.vercel.app) | RailAI Sentinel X |
 | --- | --- | --- |
 | Scope | Local productivity and assistant experiments | Indian train tracking, station history and next-stop forecasts |
 | Source | [Repository](https://github.com/syedayaan110/OPTIMUS) | [Repository](https://github.com/syedayaan110/RailAI-Sentinel-X) |

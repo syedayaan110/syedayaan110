@@ -16,19 +16,19 @@ I'm studying computer science at Integral University. My main interests are Pyth
 
 | Repository | Guided walkthrough |
 | --- | --- |
-| OPTIMUS | [Step-by-step tutorial](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/BEGINNER_GUIDE.md) |
+| [OPTIMUS](https://optimus-chat.vercel.app) | [Step-by-step tutorial](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/BEGINNER_GUIDE.md) |
 | RailAI Sentinel X | [Step-by-step tutorial](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BEGINNER_GUIDE.md) |
 | This portfolio | [Files, artwork and activity map explained](START_HERE.md#6-explore-this-profile-repository) |
 
 ## Featured projects
 
-### [OPTIMUS](https://github.com/syedayaan110/OPTIMUS)
+### [OPTIMUS](https://optimus-chat.vercel.app)
 
 [![OPTIMUS CI](https://github.com/syedayaan110/OPTIMUS/actions/workflows/ci.yml/badge.svg)](https://github.com/syedayaan110/OPTIMUS/actions/workflows/ci.yml)
 
-A personal assistant for tasks, notes and expenses, with encrypted local storage and undo. Also includes a separate chat interface and an experimental Android build.
+An AI assistant for research, file questions, planning and reminders. The web app supports a shared model for visitors, local browser inference and personal provider keys.
 
-**Explore:** [Chat 2.0](https://optimus-chat.vercel.app) · [Quickstart](https://github.com/syedayaan110/OPTIMUS#quick-start-on-windows) · [Documentation](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/INDEX.md) · [Android preview](https://github.com/syedayaan110/OPTIMUS/releases/tag/android-v0.5.0-preview1)
+**[Open OPTIMUS](https://optimus-chat.vercel.app)** · [Source code](https://github.com/syedayaan110/OPTIMUS) · [Quickstart](https://github.com/syedayaan110/OPTIMUS#quick-start-on-windows) · [Documentation](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/INDEX.md) · [Android preview](https://github.com/syedayaan110/OPTIMUS/releases/tag/android-v0.6.0-preview1)
 
 **Try it:** [Transaction rollback demo](https://github.com/syedayaan110/OPTIMUS#try-a-failed-transaction) · [Threat model](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/threat-model.md). Physical Windows device validation remains pending.
 
