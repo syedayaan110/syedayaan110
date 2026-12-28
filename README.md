@@ -26,11 +26,11 @@ I'm studying computer science at Integral University. My main interests are Pyth
 
 [![OPTIMUS CI](https://github.com/syedayaan110/OPTIMUS/actions/workflows/ci.yml/badge.svg)](https://github.com/syedayaan110/OPTIMUS/actions/workflows/ci.yml)
 
-An AI assistant for research, file questions, planning and reminders. The web app supports a shared model for visitors, local browser inference and personal provider keys.
+I built OPTIMUS to keep research, study plans and reminders in one place. The web app can look up a topic, show the passages behind its answer and turn a goal into a checklist. For chat, it supports a host-provided model, a personal API key or a model running in the browser.
 
-**[Open OPTIMUS](https://optimus-chat.vercel.app)** · [Source code](https://github.com/syedayaan110/OPTIMUS) · [Quickstart](https://github.com/syedayaan110/OPTIMUS#quick-start-on-windows) · [Documentation](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/INDEX.md) · [Android preview](https://github.com/syedayaan110/OPTIMUS/releases/tag/android-v0.6.0-preview1)
+**[Open OPTIMUS](https://optimus-chat.vercel.app)** · [Source code](https://github.com/syedayaan110/OPTIMUS) · [Quickstart](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/BEGINNER_GUIDE.md#6-chat-32) · [Documentation](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/INDEX.md) · [Android preview](https://github.com/syedayaan110/OPTIMUS/releases/tag/android-v0.6.0-preview1)
 
-**Try it:** [Transaction rollback demo](https://github.com/syedayaan110/OPTIMUS#try-a-failed-transaction) · [Threat model](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/threat-model.md). Physical Windows device validation remains pending.
+**Try it without a key.** Ask “What is the latest Node.js version?”, review the query and choose **Search**. Open a numbered source to check the release date. [How I tested shared chat](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/INTELLIGENCE.md#release-checks) · [Local rollback demo](https://github.com/syedayaan110/OPTIMUS#try-a-failed-transaction) · [Privacy and limits](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/threat-model.md)
 
 ### [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X)
 
@@ -55,7 +55,7 @@ RailAI began as our internal hackathon team project. Passengers can now follow a
 | Languages | Python · JavaScript · Java · HTML · CSS |
 | ML and data | LightGBM · scikit-learn · NumPy · pandas · TensorFlow.js |
 | Backend and storage | FastAPI · Node.js · SQLite |
-| Local models | Ollama · Qwen3 · llama.cpp (development experiments) |
+| Local models | Ollama · WebLLM · Qwen3 · llama.cpp (development experiments) |
 | Engineering | Git · GitHub Actions · pytest · unittest · Vercel |
 
 I'm still learning these tools.

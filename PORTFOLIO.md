@@ -8,12 +8,12 @@
 
 | | [OPTIMUS](https://optimus-chat.vercel.app) | RailAI Sentinel X |
 | --- | --- | --- |
-| Scope | Local productivity and assistant experiments | Indian train tracking, station history and next-stop forecasts |
+| Scope | Web research with citations, shared or local chat, goal check-ins and a transactional Python notebook | Indian train tracking, station history and next-stop forecasts |
 | Source | [Repository](https://github.com/syedayaan110/OPTIMUS) | [Repository](https://github.com/syedayaan110/RailAI-Sentinel-X) |
-| Beginner tutorial | [OPTIMUS](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/BEGINNER_GUIDE.md) | [RailAI](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BEGINNER_GUIDE.md) |
-| Setup | [Windows quickstart](https://github.com/syedayaan110/OPTIMUS#quick-start-on-windows) | [Quickstart](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/QUICKSTART.md) |
+| Beginner tutorial | [Chat walkthrough](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/BEGINNER_GUIDE.md#6-chat-32) | [RailAI](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BEGINNER_GUIDE.md) |
+| Setup | [Shared AI](https://github.com/syedayaan110/OPTIMUS/blob/main/web/README.md#enable-shared-chat-for-all-visitors) · [Windows quickstart](https://github.com/syedayaan110/OPTIMUS#quick-start-on-windows) | [Quickstart](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/QUICKSTART.md) |
 | Design | [Architecture](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/architecture.md) | [Architecture](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/ARCHITECTURE.md) |
-| Evaluation | [Reviewer guide](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/reviewer-guide.md) | [Benchmarks](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BENCHMARKS.md) |
+| Evaluation | [3.2 test results](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/INTELLIGENCE.md#release-checks) · [Reviewer guide](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/reviewer-guide.md) | [Benchmarks](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BENCHMARKS.md) |
 | Limitations | [Threat model](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/threat-model.md) | [Model card](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/MODEL_CARD.md) |
 | CI | [Runs](https://github.com/syedayaan110/OPTIMUS/actions/workflows/ci.yml) | [Runs](https://github.com/syedayaan110/RailAI-Sentinel-X/actions/workflows/ci.yml) |
 
@@ -21,7 +21,7 @@
 
 1. Open either project's README and read its scope and limitations.
 2. Review its test workflow and architecture.
-3. For OPTIMUS, try the disposable transaction demo. For RailAI, [check a sample trip and a forecast](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/REVIEWER_GUIDE.md).
+3. In [OPTIMUS](https://optimus-chat.vercel.app), ask for the latest Node.js version and check the linked sources. The [Python demo](https://github.com/syedayaan110/OPTIMUS#try-a-failed-transaction) tests rollback separately. For RailAI, [check a sample trip and a forecast](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/REVIEWER_GUIDE.md).
 4. Read the engineering log for decisions and unresolved work.
 
 ## RailAI Sentinel X 7.0

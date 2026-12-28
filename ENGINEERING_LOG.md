@@ -1,6 +1,16 @@
 # Engineering log
 
-[Back to the profile](README.md) · [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X) · [OPTIMUS](https://github.com/syedayaan110/OPTIMUS)
+[Back to the profile](README.md) · [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X) · [OPTIMUS](https://optimus-chat.vercel.app)
+
+## 28 December 2026 · OPTIMUS 3.2
+
+**How can visitors try the same model without sharing a key or a chat history?** I moved the shared provider choice to the server. Visitors can send a question, but they cannot change the model or destination for the host’s key. Each browser profile keeps its own history. A visitor can also choose an on-device model or connect a personal provider.
+
+I checked the experience in two separate browser profiles with a simulated provider. Both received replies, and their histories stayed separate. The web suite passed 86 tests. Seven live research checks also passed, including a question designed to return no evidence. The public site had no shared key configured during those checks, so live shared inference still needs a provider test.
+
+Shared calls use the host’s quota. Local request counters can reset on restart or multiply across instances. The app supports an optional shared counter store, and the host should set a spending limit with the provider.
+
+[Open OPTIMUS](https://optimus-chat.vercel.app) · [Implementation](https://github.com/syedayaan110/OPTIMUS/tree/f8f1e38d24d1e3ff7cb107496f49ecff0758ee5d/web) · [CI run](https://github.com/syedayaan110/OPTIMUS/actions/runs/52309852685) · [Reproduce the checks](https://github.com/syedayaan110/OPTIMUS/blob/main/web/README.md#verification)
 
 ## 21 December 2026 · RailAI passenger tracker
 
