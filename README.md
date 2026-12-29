@@ -16,7 +16,7 @@ I'm studying computer science at Integral University. My main interests are Pyth
 
 | Repository | Guided walkthrough |
 | --- | --- |
-| [OPTIMUS] | [Step-by-step tutorial](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/BEGINNER_GUIDE.md) |
+| OPTIMUS | [Step-by-step tutorial](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/BEGINNER_GUIDE.md) |
 | RailAI Sentinel X | [Step-by-step tutorial](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BEGINNER_GUIDE.md) |
 | This portfolio | [Files, artwork and activity map explained](START_HERE.md#6-explore-this-profile-repository) |
 
