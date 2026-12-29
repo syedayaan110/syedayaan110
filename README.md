@@ -14,10 +14,10 @@ I'm studying computer science at Integral University. My main interests are Pyth
 
 **[Complete beginner's guide to this portfolio](START_HERE.md)** — what GitHub is, which repository to open, how to try a demo, download code, run it and read the results.
 
-| Repository | Guided walkthrough |
+| Live demo | Guided walkthrough |
 | --- | --- |
-| OPTIMUS | [Step-by-step tutorial](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/BEGINNER_GUIDE.md) |
-| RailAI Sentinel X | [Step-by-step tutorial](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BEGINNER_GUIDE.md) |
+| [Open OPTIMUS](https://optimus-chat.vercel.app) | [Step-by-step tutorial](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/BEGINNER_GUIDE.md) |
+| [Open RailAI Sentinel X](https://railai-sentinel-x.vercel.app/) | [Step-by-step tutorial](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BEGINNER_GUIDE.md) |
 | This portfolio | [Files, artwork and activity map explained](START_HERE.md#6-explore-this-profile-repository) |
 
 ## Featured projects
@@ -26,7 +26,7 @@ I'm studying computer science at Integral University. My main interests are Pyth
 
 [![OPTIMUS CI](https://github.com/syedayaan110/OPTIMUS/actions/workflows/ci.yml/badge.svg)](https://github.com/syedayaan110/OPTIMUS/actions/workflows/ci.yml)
 
-I built OPTIMUS to keep research, study plans and reminders in one place. The web app can look up a topic, show the passages behind its answer and turn a goal into a checklist. For chat, it supports a host-provided model, a personal API key or a model running in the browser. The Windows and Android previews also include an offline model.
+I built OPTIMUS to keep research, study plans and reminders in one place. Review a search, check the source passages and turn a goal into a checklist. For longer questions, try **Deep think** with a connected model. The Windows and Android previews include Qwen for offline chat. Choose **Open workspace** to use the research tools.
 
 **[Open OPTIMUS](https://optimus-chat.vercel.app)** · [Source code](https://github.com/syedayaan110/OPTIMUS) · [Quickstart](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/BEGINNER_GUIDE.md#6-chat-32) · [Documentation](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/INDEX.md) · [Windows 3.2](https://github.com/syedayaan110/OPTIMUS/releases/tag/windows-v3.2.0-preview1) · [Android 3.2](https://github.com/syedayaan110/OPTIMUS/releases/tag/android-v3.2.0-preview1)
 
@@ -40,7 +40,7 @@ RailAI began as our internal hackathon team project. Passengers can now follow a
 
 [Open the tracker](https://railai-sentinel-x.vercel.app/) · [Beginner walkthrough](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BEGINNER_GUIDE.md) · [Android preview](https://github.com/syedayaan110/RailAI-Sentinel-X/releases/tag/v7.0.0) · [How it works](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/ARCHITECTURE.md)
 
-**Try it without a live lookup.** Open **History**, load train **12002** and choose **LAR · Lalitpur** to see how its arrival times varied.
+**Try it without a live lookup.** Open **History**, load **12002**, then select **LAR · Lalitpur** and **30 days**. The [29 archived reports](https://railai-sentinel-x.vercel.app/api/v7/history?train=12002&station=LAR) show a median arrival delay of **17 minutes**.
 
 **How close were the forecasts?** On 185,240 archived trips between consecutive stops, the LightGBM model missed the next arrival by **6.68 minutes** on average. Assuming the delay stayed the same gave **9.32 minutes**. [See the comparison](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BENCHMARKS.md) and [limits of the 92-train archive](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/MODEL_CARD.md).
 
@@ -64,7 +64,7 @@ I'm still learning these tools.
 
 <img src="assets/training-arc.svg" width="100%" alt="Learning focus: Python foundations, applied ML evaluation and reliable systems">
 
-**AURA:** a research idea about multimodal human–AI interaction, not a released project.
+**ULTRA MAGNUS** is my early research concept for assistants that can combine speech, gestures and visual context. It’s still at the design stage.
 
 ## GitHub activity
 

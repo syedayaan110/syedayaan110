@@ -6,6 +6,7 @@ on:
   push:
     branches: [main]
     paths:
+      - 'scripts/contribution_city.py'
       - 'scripts/portfolio_stats.py'
       - 'scripts/contribution_map_3d.py'
       - '.github/workflows/contribution-city.yml'
@@ -29,6 +30,16 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/portfolio_stats.py
+      - name: Check all three profile graphics before publishing
+        run: |
+          python3 - <<'PY'
+          from xml.etree import ElementTree
+          for name in ("contribution-city", "contribution-map-3d", "portfolio-stats"):
+              path = f"assets/{name}.svg"
+              root = ElementTree.parse(path).getroot()
+              if root.tag != "{http://www.w3.org/2000/svg}svg" or not len(root):
+                  raise ValueError(f"Invalid or empty profile graphic in {path}")
+          PY
       - name: Commit updated SVGs
         run: |
           git config user.name "github-actions[bot]"

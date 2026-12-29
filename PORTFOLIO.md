@@ -15,6 +15,7 @@
 | Design | [Architecture](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/architecture.md) | [Architecture](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/ARCHITECTURE.md) |
 | Evaluation | [3.2 test results](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/INTELLIGENCE.md#release-checks) · [Reviewer guide](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/reviewer-guide.md) | [Benchmarks](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BENCHMARKS.md) |
 | Limitations | [Threat model](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/threat-model.md) | [Model card](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/MODEL_CARD.md) |
+| Downloads | [Windows 3.2](https://github.com/syedayaan110/OPTIMUS/releases/tag/windows-v3.2.0-preview1) · [Android 3.2](https://github.com/syedayaan110/OPTIMUS/releases/tag/android-v3.2.0-preview1) | [Android preview](https://github.com/syedayaan110/RailAI-Sentinel-X/releases/tag/v7.0.0) |
 | CI | [Runs](https://github.com/syedayaan110/OPTIMUS/actions/workflows/ci.yml) | [Runs](https://github.com/syedayaan110/RailAI-Sentinel-X/actions/workflows/ci.yml) |
 
 ## Review in five minutes
@@ -23,6 +24,14 @@
 2. Review its test workflow and architecture.
 3. In [OPTIMUS](https://optimus-chat.vercel.app), ask for the latest Node.js version and check the linked sources. The [Python demo](https://github.com/syedayaan110/OPTIMUS#try-a-failed-transaction) tests rollback separately. For RailAI, [check a sample trip and a forecast](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/REVIEWER_GUIDE.md).
 4. Read the engineering log for decisions and unresolved work.
+
+## OPTIMUS 3.2
+
+[Windows guide](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/WINDOWS_APP.md) · [Android guide](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/ANDROID_APP.md) · [Packaged workspace source](https://github.com/syedayaan110/OPTIMUS/tree/2f5fb7b38a554d1eb601680cf0745a897d97f55f/app/workspace)
+
+For a quick comparison, open a fresh workspace, choose **On device** and ask for a short study plan while offline. Reconnect, ask for the latest Node.js version, review the query and open a numbered source. Search works independently of shared chat. **Shared AI** only appears when the host has configured a provider. Keep private material in the encrypted notebook. Workspace history is stored separately.
+
+The [Windows runner](https://github.com/syedayaan110/OPTIMUS/actions/runs/52468653161) and [Android emulator](https://github.com/syedayaan110/OPTIMUS/actions/runs/52468653123) exercised local answers, cancellation and search. Physical laptop and phone testing remains open.
 
 ## RailAI Sentinel X 7.0
 

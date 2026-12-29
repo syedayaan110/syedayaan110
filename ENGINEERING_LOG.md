@@ -2,6 +2,16 @@
 
 [Back to the profile](README.md) · [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X) · [OPTIMUS](https://optimus-chat.vercel.app)
 
+## 29 December 2026 · Testing the installed apps
+
+The OPTIMUS 3.2 previews bundle a model for offline chat. Windows offers a smaller Mini download, while the Windows 4B and Android builds use Qwen3-4B. The Windows runner tested installation through uninstall. The Android 12 emulator produced an offline answer and stopped a running request. These tests still leave performance on a physical phone and a low-memory laptop open.
+
+[Windows run](https://github.com/syedayaan110/OPTIMUS/actions/runs/52468653161) · [Android run](https://github.com/syedayaan110/OPTIMUS/actions/runs/52468653123) · [Notebook transfer checks](https://github.com/syedayaan110/OPTIMUS/actions/runs/52468653138)
+
+The [public model status](https://optimus-chat.vercel.app/api/shared) returned `enabled: false` during this check. Search and offline replies can work even with shared chat disabled. A successful provider reply is the test for shared chat.
+
+On RailAI, the website and [GitHub release](https://github.com/syedayaan110/RailAI-Sentinel-X/releases/tag/v7.0.0) served the same Android package. The [Lalitpur archive](https://railai-sentinel-x.vercel.app/api/v7/history?train=12002&station=LAR) matched the guide’s 29 reports and 17-minute median. That example can be repeated without using a live RailRadar request.
+
 ## 28 December 2026 · OPTIMUS 3.2
 
 **How can visitors try the same model without sharing a key or a chat history?** I moved the shared provider choice to the server. Visitors can send a question, but they cannot change the model or destination for the host’s key. Each browser profile keeps its own history. A visitor can also choose an on-device model or connect a personal provider.

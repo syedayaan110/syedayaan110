@@ -28,7 +28,7 @@ GitHub is a website where developers keep code, documentation and a record of ch
 | [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X) | A passenger app for following Indian trains, checking delays and estimating the next arrival. | [Beginner guide](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BEGINNER_GUIDE.md) |
 | [syedayaan110](https://github.com/syedayaan110/syedayaan110) | This portfolio, visual assets, links and automated activity reports. | [Explore the profile repository](#6-explore-this-profile-repository) |
 
-AURA is an early research interest, not an available public project in this index.
+ULTRA MAGNUS is an early research concept. The two working demos are OPTIMUS and RailAI.
 
 ## 3. Visit in five minutes (no installation)
 
@@ -50,13 +50,17 @@ The [illustrated guide](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/m
 
 ## 4. Download and run code
 
-If you want to run a project locally, open its beginner guide first. The projects require different Python versions.
+**Want to use OPTIMUS offline?** Install a preview from GitHub Releases. Choose [Windows 3.2](https://github.com/syedayaan110/OPTIMUS/releases/tag/windows-v3.2.0-preview1) (Mini or 4B) or [Android 3.2](https://github.com/syedayaan110/OPTIMUS/releases/tag/android-v3.2.0-preview1) (4B). These installers include the model. You can skip the coding steps below. If you’re upgrading, back up your encrypted notebook first. Follow the instructions for your device.
 
-1. Install the Python version listed in the guide and optionally Git.
+[Windows guide](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/WINDOWS_APP.md) · [Android guide](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/ANDROID_APP.md)
+
+**Want to change the code?** Select the project and runtime in the table below.
+
+1. Install Node.js for the OPTIMUS web app or the specified Python version for the other examples. Git is optional.
 2. On a repository page, use the green **Code** button, then **Download ZIP** (or use git clone from the guide).
 3. Extract the ZIP to a normal project folder.
 4. Open a terminal in the extracted folder. Find the file named README.md to confirm you are in the right place.
-5. Follow the virtual-environment and installation commands in the relevant guide.
+5. Follow the launcher or Python environment instructions for the project you chose.
 6. Run the sample and compare your results with the expected output.
 7. If something fails, use the troubleshooting section. Keep any private data outside public repositories.
 
