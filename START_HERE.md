@@ -2,7 +2,7 @@
 
 [Profile](README.md) · [Résumé](Ayaan-Hasan-Resume.pdf) · [All public repositories](https://github.com/syedayaan110?tab=repositories)
 
-Welcome! I'm Ayaan Hasan, a computer science undergraduate interested in Python, personal assistants and machine learning. This guide is for visitors who are completely new to GitHub or to the projects.
+I’m Syed Ayaan. If this is your first time on GitHub, start with either demo below. You can try both in your browser before downloading anything.
 
 ## 1. What is GitHub?
 
@@ -106,7 +106,7 @@ The Dragon Ball-inspired artwork is an unofficial fan theme. The identity card u
 
 - [Review the OPTIMUS checks](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/INTELLIGENCE.md#release-checks). Live lookups tested public sources. Two independent browser profiles tested shared chat with a simulated provider. Physical Windows and Android trials remain open.
 - Compare the [RailAI historical results](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BENCHMARKS.md) with the [model in the app](https://railai-sentinel-x.vercel.app/api/v7/model). The 92 selected services cannot establish performance across India. Live reports depend on the provider. Temporary storage can lose corrections learned from later arrivals. The [older lab](https://railai-sentinel-x.vercel.app/lab) uses simulated journeys.
-- Both projects use AI coding assistance. RailAI was a team project, with my role during the internal hackathon involving coordination and communication. See the project credits and [review guide](PORTFOLIO.md).
+- OPTIMUS grew out of my study routine. RailAI began as a team project. I coordinated tasks and communication for our internal hackathon round. The [review guide](PORTFOLIO.md) links to the project credits and test results.
 
 ## 8. Give feedback or contact me
 

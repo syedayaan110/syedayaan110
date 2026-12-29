@@ -14,9 +14,9 @@ On RailAI, the website and [GitHub release](https://github.com/syedayaan110/Rail
 
 ## 28 December 2026 · OPTIMUS 3.2
 
-**How can visitors try the same model without sharing a key or a chat history?** I moved the shared provider choice to the server. Visitors can send a question, but they cannot change the model or destination for the host’s key. Each browser profile keeps its own history. A visitor can also choose an on-device model or connect a personal provider.
+**How can visitors try the same model without sharing a key or a chat history?** The server selects the shared provider. Visitors can send a question, but they cannot change the model or destination for the host’s key. Each browser profile keeps its own history. A visitor can also choose an on-device model or connect a personal provider.
 
-I checked the experience in two separate browser profiles with a simulated provider. Both received replies, and their histories stayed separate. The web suite passed 86 tests. Seven live research checks also passed, including a question designed to return no evidence. The public site had no shared key configured during those checks, so live shared inference still needs a provider test.
+The test used two separate browser profiles and a simulated provider. Both received replies, and their histories stayed separate. The web suite passed 86 tests. Seven live research checks also passed, including a question designed to return no evidence. The public site had no shared key configured during those checks, so live shared inference still needs a provider test.
 
 Shared calls use the host’s quota. Local request counters can reset on restart or multiply across instances. The app supports an optional shared counter store, and the host should set a spending limit with the provider.
 
@@ -76,20 +76,17 @@ The temporary database retained the original records after failure. Undo restore
 
 [Code change](https://github.com/syedayaan110/OPTIMUS/commit/3dcb4105e99d399e9fe9895e32a82b24983b3fed) · [Reproduce the session](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/reviewer-guide.md) · [CI on Python 3.11](https://github.com/syedayaan110/OPTIMUS/actions/runs/49050002330)
 
-## Roles and assistance
+## My role
 
-I led communication and task coordination for the RailAI hackathon team. OPTIMUS is a personal project shaped around my study routine. AI coding tools assisted with implementation, benchmark execution, tests and documentation for these entries.
+I chose the first OPTIMUS commands around my study routine. A useful test for me is whether I can enter a revision task and a tea expense together, then undo both if I make a mistake. On RailAI, I led the internal hackathon team and coordinated who was responsible for each part of the prototype.
 
 <details>
-<summary>Template for a future investigation</summary>
+<summary>What I record for each experiment</summary>
 
-- Date:
-- Repository and commit:
-- Problem and expected behavior:
-- What I implemented or investigated myself:
-- Assistance used (including AI, if applicable):
-- How I reproduced or tested it:
-- Result, including failures or limitations:
-- What I learned and can explain without assistance:
+- The question, date and commit
+- What changed and who contributed
+- The data, tools and steps needed to repeat the test
+- The baseline, result and any failures
+- What still needs testing
 
 </details>

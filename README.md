@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/saiyan-ascension.svg" width="100%" alt="Ayaan Hasan — Ultra Instinct-inspired developer portfolio"></p>
 
-<h1 align="center">Syed Mohammad Ayaan Hasan</h1>
+<h1 align="center">Syed Ayaan</h1>
 <p align="center"><strong>Computer Science undergraduate · AI &amp; Machine Learning</strong><br>Open to Python, applied ML and software engineering internships.</p>
 <p align="center"><a href="Ayaan-Hasan-Resume.pdf"><strong>Résumé</strong></a> · <a href="https://www.linkedin.com/in/syed-ayaan-a8a918418/"><strong>LinkedIn</strong></a> · <a href="PORTFOLIO.md"><strong>Project index</strong></a> · <a href="ENGINEERING_LOG.md">Engineering log</a></p>
 
@@ -8,11 +8,11 @@
 
 <img src="assets/developer-id-full-portrait.svg" width="100%" alt="Developer identity: Ayaan Hasan, B.Tech CSE AI and ML, Integral University, Lucknow, India; Python and applied ML; open to internships">
 
-I'm studying computer science at Integral University. My main interests are Python, local assistants and machine learning.
+I’m a first-year computer science student at Integral University, Lucknow. I’m learning Python and machine learning through two projects that started with everyday questions. Can I plan a week of revision in one message? If a train leaves a station late, how much time can it make up before the next stop?
 
 ## New to my GitHub? Start here
 
-**[Complete beginner's guide to this portfolio](START_HERE.md)** — what GitHub is, which repository to open, how to try a demo, download code, run it and read the results.
+**[Start here](START_HERE.md)** if you want to try a project, follow the code or run it on your own computer.
 
 | Live demo | Guided walkthrough |
 | --- | --- |
@@ -26,17 +26,17 @@ I'm studying computer science at Integral University. My main interests are Pyth
 
 [![OPTIMUS CI](https://github.com/syedayaan110/OPTIMUS/actions/workflows/ci.yml/badge.svg)](https://github.com/syedayaan110/OPTIMUS/actions/workflows/ci.yml)
 
-I built OPTIMUS to keep research, study plans and reminders in one place. Review a search, check the source passages and turn a goal into a checklist. For longer questions, try **Deep think** with a connected model. The Windows and Android previews include Qwen for offline chat. Choose **Open workspace** to use the research tools.
+I wanted one place to keep track of revision, reminders and the questions that come up while I’m studying. That’s where OPTIMUS started. The web app can turn a goal into a checklist or show the sources behind an answer. For longer questions, try **Deep think**. The Windows and Android previews include Qwen for offline chat.
 
 **[Open OPTIMUS](https://optimus-chat.vercel.app)** · [Source code](https://github.com/syedayaan110/OPTIMUS) · [Quickstart](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/BEGINNER_GUIDE.md#6-chat-32) · [Documentation](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/INDEX.md) · [Windows 3.2](https://github.com/syedayaan110/OPTIMUS/releases/tag/windows-v3.2.0-preview1) · [Android 3.2](https://github.com/syedayaan110/OPTIMUS/releases/tag/android-v3.2.0-preview1)
 
-**Try it without a key.** Ask “What is the latest Node.js version?”, review the query and choose **Search**. Open a numbered source to check the release date. [How I tested shared chat](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/INTELLIGENCE.md#release-checks) · [Local rollback demo](https://github.com/syedayaan110/OPTIMUS#try-a-failed-transaction) · [Privacy and limits](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/threat-model.md)
+**Try it without a key.** Ask “What is the latest Node.js version?”, review the query and choose **Search**. Open a numbered source to check the release date. [Shared chat tests](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/INTELLIGENCE.md#release-checks) · [Local rollback demo](https://github.com/syedayaan110/OPTIMUS#try-a-failed-transaction) · [Privacy and limits](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/threat-model.md)
 
 ### [RailAI Sentinel X](https://github.com/syedayaan110/RailAI-Sentinel-X)
 
 [![RailAI CI](https://github.com/syedayaan110/RailAI-Sentinel-X/actions/workflows/ci.yml/badge.svg)](https://github.com/syedayaan110/RailAI-Sentinel-X/actions/workflows/ci.yml)
 
-RailAI began as our internal hackathon team project. Passengers can now follow an Indian train on a map, check its latest RailRadar report, and compare the next arrival with a machine learning estimate. There’s also a phone speedometer for the ride.
+RailAI started with our college hackathon team. You can follow a train on the map, check its latest RailRadar report and compare the next arrival estimate with past journeys. On board, your phone can also measure speed.
 
 [Open the tracker](https://railai-sentinel-x.vercel.app/) · [Beginner walkthrough](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BEGINNER_GUIDE.md) · [Android preview](https://github.com/syedayaan110/RailAI-Sentinel-X/releases/tag/v7.0.0) · [How it works](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/ARCHITECTURE.md)
 
@@ -58,7 +58,7 @@ RailAI began as our internal hackathon team project. Passengers can now follow a
 | Local models | Ollama · WebLLM · Qwen3 · llama.cpp (development experiments) |
 | Engineering | Git · GitHub Actions · pytest · unittest · Vercel |
 
-I'm still learning these tools.
+I’m currently working on Python fundamentals, data structures and how to tell whether a model improves on a simple baseline.
 
 ## Current learning
 
@@ -74,7 +74,7 @@ I'm still learning these tools.
 
 [Map generator](scripts/contribution_map_3d.py) · [Daily refresh workflow](https://github.com/syedayaan110/syedayaan110/actions/workflows/contribution-city.yml) · [All repositories](https://github.com/syedayaan110?tab=repositories)
 
-Updated daily from GitHub. Bar height is square-root scaled; language shares are based on code bytes.
+The charts update daily. Taller bars mean more contributions. Language shares reflect the amount of code in each language.
 
 <details>
 <summary>Artwork and earlier contribution map</summary>
@@ -87,8 +87,10 @@ I also photograph and film university sports and events. [Artwork archive](asset
 
 ## Project credits
 
-Both projects use AI coding assistance. I coordinated the RailAI hackathon team. [Engineering log](ENGINEERING_LOG.md) · [Reviewer guide](PORTFOLIO.md).
+OPTIMUS is my personal project. I led the RailAI team during our internal Smart India Hackathon 2026 round, splitting up tasks and coordinating the team’s work.
+
+[Engineering log](ENGINEERING_LOG.md) · [Reviewer guide](PORTFOLIO.md)
 
 <img src="assets/saiyan-divider.svg" width="100%" alt="Seven Dragon Balls">
 
-<p align="center"><strong>Build. Learn. Evolve.</strong><br><a href="https://www.linkedin.com/in/syed-ayaan-a8a918418/">Connect on LinkedIn</a><br><sub>Unofficial Dragon Ball-inspired fan theme.</sub></p>
+<p align="center"><a href="https://www.linkedin.com/in/syed-ayaan-a8a918418/">Connect on LinkedIn</a><br><sub>Unofficial Dragon Ball-inspired fan theme.</sub></p>

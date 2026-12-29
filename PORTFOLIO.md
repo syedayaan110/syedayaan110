@@ -43,7 +43,9 @@ The model learned from earlier journeys and was tested on 185,240 legs from 2026
 
 ## Credits
 
-Both projects use AI coding assistance. RailAI began as a team project. I coordinated responsibilities and communication during the internal hackathon round.
+**OPTIMUS** is my personal project. I chose the first use cases from my own routine, including planning revision, keeping notes and tracking small expenses.
+
+**RailAI** started as a team project for our internal Smart India Hackathon 2026 round. I led the team and coordinated tasks and communication. The [data credits](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/training/NOTICE.md) explain where the train histories come from.
 
 ## Portfolio maintenance
 

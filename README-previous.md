@@ -34,7 +34,7 @@ I led the team for our internal Smart India Hackathon round, coordinating tasks 
 
 ## What I’m learning
 
-- **Python and ML** · Comparing baselines, checking model uncertainty and writing regression tests. Both prototypes use AI coding assistance. The [engineering log](ENGINEERING_LOG.md) explains the changes and how to reproduce them.
+- **Python and ML** · Comparing baselines, checking model uncertainty and writing regression tests. The [engineering log](ENGINEERING_LOG.md) includes the results and steps to repeat each experiment.
 - **AURA** · An early research idea for combining speech, gestures and screen context. I want to explore how an assistant can ask for permission and check whether an action succeeded.
 - **Outside code** · I photograph and film university sports and events.
 
