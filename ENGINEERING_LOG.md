@@ -8,9 +8,9 @@ The OPTIMUS 3.2 previews bundle a model for offline chat. Windows offers a small
 
 [Windows run](https://github.com/syedayaan110/OPTIMUS/actions/runs/52468653161) · [Android run](https://github.com/syedayaan110/OPTIMUS/actions/runs/52468653123) · [Notebook transfer checks](https://github.com/syedayaan110/OPTIMUS/actions/runs/52468653138)
 
-The [public model status](https://optimus-chat.vercel.app/api/shared) returned `enabled: false` during this check. Search and offline replies can work even with shared chat disabled. A successful provider reply is the test for shared chat.
+The [web suite](https://github.com/syedayaan110/OPTIMUS/actions/runs/52516807959) passed 89 tests, including three checks for the offline interface, request handling and the browser guide link. The public site now links to the browser guide on the default branch. Its shared model was disabled at the time of the check. Search and offline replies can work independently. [How to verify a shared provider](https://github.com/syedayaan110/OPTIMUS/blob/main/web/README.md#enable-shared-chat-for-all-visitors)
 
-On RailAI, the website and [GitHub release](https://github.com/syedayaan110/RailAI-Sentinel-X/releases/tag/v7.0.0) served the same Android package. The [Lalitpur archive](https://railai-sentinel-x.vercel.app/api/v7/history?train=12002&station=LAR) matched the guide’s 29 reports and 17-minute median. That example can be repeated without using a live RailRadar request.
+On RailAI, the website and [GitHub release](https://github.com/syedayaan110/RailAI-Sentinel-X/releases/tag/v7.0.0) served the same Android package. The [Lalitpur archive](https://railai-sentinel-x.vercel.app/api/v7/history?train=12002&station=LAR) matched the guide’s 29 reports and 17-minute median. The [RailAI checks](https://github.com/syedayaan110/RailAI-Sentinel-X/actions/runs/52516269764) now verify the package checksum and the example without using a live RailRadar request.
 
 ## 28 December 2026 · OPTIMUS 3.2
 
