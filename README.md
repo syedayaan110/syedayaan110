@@ -28,7 +28,7 @@ I’m a first-year computer science student at Integral University, Lucknow. I�
 
 I wanted one place to keep track of revision, reminders and the questions that come up while I’m studying. That’s where OPTIMUS started. The web app can turn a goal into a checklist or show the sources behind an answer. For longer questions, try **Deep think**. The Windows and Android previews include Qwen for offline chat.
 
-**[Open OPTIMUS](https://optimus-chat.vercel.app)** · [Source code](https://github.com/syedayaan110/OPTIMUS) · [Quickstart](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/BEGINNER_GUIDE.md#6-chat-32) · [Documentation](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/INDEX.md) · [Windows 3.2](https://github.com/syedayaan110/OPTIMUS/releases/tag/windows-v3.2.0-preview1) · [Android 3.2](https://github.com/syedayaan110/OPTIMUS/releases/tag/android-v3.2.0-preview1)
+**[Open OPTIMUS](https://optimus-chat.vercel.app)** · [Source code](https://github.com/syedayaan110/OPTIMUS) · [Quickstart](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/BEGINNER_GUIDE.md#6-chat-32) · [Documentation](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/INDEX.md) · [Windows 3.2.1](https://github.com/syedayaan110/OPTIMUS/releases/tag/windows-v3.2.1-preview1) · [Android 3.2.1](https://github.com/syedayaan110/OPTIMUS/releases/tag/android-v3.2.1-preview1)
 
 **Try it without a key.** Ask “What is the latest Node.js version?”, review the query and choose **Search**. Open a numbered source to check the release date. [Shared chat tests](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/INTELLIGENCE.md#release-checks) · [Local rollback demo](https://github.com/syedayaan110/OPTIMUS#try-a-failed-transaction) · [Privacy and limits](https://github.com/syedayaan110/OPTIMUS/blob/main/docs/threat-model.md)
 
@@ -38,7 +38,7 @@ I wanted one place to keep track of revision, reminders and the questions that c
 
 RailAI started with our college hackathon team. You can follow a train on the map, check its latest RailRadar report and compare the next arrival estimate with past journeys. On board, your phone can also measure speed.
 
-[Open the tracker](https://railai-sentinel-x.vercel.app/) · [Beginner walkthrough](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BEGINNER_GUIDE.md) · [Android preview](https://github.com/syedayaan110/RailAI-Sentinel-X/releases/tag/v7.0.0) · [How it works](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/ARCHITECTURE.md)
+[Open the tracker](https://railai-sentinel-x.vercel.app/) · [Beginner walkthrough](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BEGINNER_GUIDE.md) · [Android preview](https://github.com/syedayaan110/RailAI-Sentinel-X/releases/tag/v7.0.1-preview1) · [How it works](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/ARCHITECTURE.md)
 
 **Try it without a live lookup.** Open **History**, load **12002**, then select **LAR · Lalitpur** and **30 days**. The [29 archived reports](https://railai-sentinel-x.vercel.app/api/v7/history?train=12002&station=LAR) show a median arrival delay of **17 minutes**.
 
