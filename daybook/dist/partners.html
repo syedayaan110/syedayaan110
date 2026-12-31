@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daybook · Test series partnerships</title>
+<meta name="description" content="Bring a practice paper or a test series to students planning for your exam. Propose a free mock, a sponsored listing or a referral partnership.">
+<meta name="theme-color" content="#126452"><meta name="referrer" content="no-referrer">
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="app.css"><link rel="stylesheet" href="partners.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('studytheme')||'light'}catch{}</script>
+</head>
+<body>
+<header id="top"><div class="wrap head"><a class="brand" href="./"><img src="mark.svg" width="36" alt="">Daybook</a><a class="btn sm" href="./#practice">View practice library</a></div></header>
+<main>
+<section class="hero"><div class="heroInner"><span class="kicker">Test series partnerships</span><h1>Put a mock test on a student’s calendar.</h1><p>Offer a sample paper or a test series that fits the exam a student is preparing for.</p></div></section>
+<div class="partnerGrid">
+<section class="optionsList">
+<h2>Ways to collaborate</h2>
+<div class="option"><span class="symbol"><svg viewBox="0 0 24 24"><path d="M12 7Q6 3 2 6v13q4-3 10 1 6-4 10-1V6q-4-3-10 1v13"/></svg></span><div><h3>Free sample paper</h3><p>Let students try one complete mock with an answer key before they choose a series.</p></div></div>
+<div class="option"><span class="symbol"><svg viewBox="0 0 24 24"><path d="M5 21V4q4-2 8 0t7 0v10q-4 2-8 0t-7 0"/></svg></span><div><h3>Sponsored series</h3><p>Agree on a fixed fee and dates for a clearly labelled spot in the practice library.</p></div></div>
+<div class="option"><span class="symbol"><svg viewBox="0 0 24 24"><path d="M9 15l6-6M10 7l2-2a5 5 0 0 1 7 7l-2 2m-3 3-2 2a5 5 0 0 1-7-7l2-2"/></svg></span><div><h3>Referral partnership</h3><p>Use a dedicated link or coupon. Your team tracks qualifying sales and shares an agreed commission.</p></div></div>
+<div class="promise"><b>Students stay in control</b><p>Planning stays free. Paid offers carry a disclosure. We never share student schedules, syllabi or scores. All proposals are reviewed before publication.</p></div>
+</section>
+<section class="card pad contact">
+<div id="draftForm">
+<h2>Propose a collaboration</h2><p>Prepare a short introduction to send on LinkedIn.</p>
+<form id="pitch">
+<label>Organisation<input name="org" required maxlength="90" placeholder="Your institute or platform"></label>
+<label>Exams covered<input name="exams" required maxlength="150" placeholder="e.g. CAT, SSC CGL or NEET UG"></label>
+<label>Partnership type<select name="type"><option>Free sample paper</option><option>Sponsored series</option><option>Referral partnership</option></select></label>
+<label>Sample or website<input type="url" name="url" required placeholder="https://" maxlength="450"></label>
+<label>Offer details<textarea name="terms" rows="3" maxlength="700" required placeholder="Describe the test, student price, dates and proposed terms."></textarea></label>
+<p class="err" role="alert" id="warning"></p>
+<button class="btn primary wide">Prepare message</button>
+</form>
+</div>
+<div id="preview" hidden><h2>Your draft is ready</h2><p>Copy the message, open Ayaan’s LinkedIn profile and paste it into a message or connection request. LinkedIn may require sign-in. Nothing has been sent.</p>
+<textarea id="message" aria-label="Partnership message" rows="10"></textarea>
+<div class="group"><button class="btn primary" id="copy">Copy message</button><a class="btn" target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/syed-ayaan-a8a918418/">Open LinkedIn</a></div>
+<p role="status" id="copied"></p><button class="link" id="edit">Edit proposal</button></div>
+</section></div>
+<footer><div class="row"><span>Daybook · Independent exam planner</span><a class="link" href="./">Build a roadmap</a></div></footer>
+</main><script src="partners.js"></script></body></html>

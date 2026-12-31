@@ -1,0 +1,23 @@
+main,.wrap{max-width:1050px}
+.brand{color:var(--text);text-decoration:none}
+.heroInner{padding:42px;max-width:64%}
+.hero:before{left:32%}
+.hero h1{max-width:510px;font-size:clamp(2.25rem,4.2vw,3.4rem);margin:12px 0 16px}
+.hero p{max-width:410px;font-size:1.08rem}
+.kicker{font-size:.8rem;font-weight:bold;text-transform:uppercase;letter-spacing:.115em}
+.partnerGrid{display:grid;grid-template-columns:1fr 1.08fr;gap:6%;align-items:start}
+.optionsList{padding:24px 0 0}
+.optionsList h2,.contact h2{font-size:1.48rem}
+.option{display:flex;gap:16px;padding:23px 0;border-bottom:1px solid var(--bd)}
+.partnerGrid p{color:var(--muted);line-height:1.55;margin:6px 0 0}
+.symbol{display:grid;place-content:center;flex:none;width:42px;height:42px;border-radius:13px;color:var(--accent);background:var(--tint)}
+.symbol svg{width:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linejoin:round;stroke-linecap:round}
+.promise{margin-top:22px;padding:20px;background:var(--tint);border-radius:16px}
+.promise p{color:var(--text);font-size:.94rem}
+.contact{padding:26px}
+.contact label,.contact .btn,.contact textarea#message{margin-top:15px}
+.contact .err{color:var(--red)}
+#preview textarea{font-weight:400;font-size:1rem}
+[data-theme=dark] .hero:after{background:linear-gradient(90deg,#163931 35%,#163931db 47%,transparent 77%)}
+@media(max-width:790px){.partnerGrid{grid-template-columns:1fr;gap:22px}.optionsList{padding:0}.heroInner{padding:26px;max-width:75%}.hero p{font-size:1rem}.contact{padding:20px}}
+@media(max-width:600px){.heroInner{padding:22px 18px 112px;max-width:100%}.hero h1{font-size:2rem}.hero:before{left:-12%;height:148px}.hero:after{background:linear-gradient(#e6f1e8 56%,transparent 95%)}[data-theme=dark] .hero:after{background:linear-gradient(#163931 56%,transparent 95%)}.head .btn{font-size:.78rem;padding:8px}.option{padding:17px 0}.kicker{font-size:.735rem}.optionsList h2,.contact h2{font-size:1.3rem}}
