@@ -8,7 +8,7 @@ function builderHeader(){
  ic('theme',dark?'sun':'moon',dark?'Light mode':'Dark mode','','icon',20)+ic('settings','gear','Settings','','icon',20)+'</div></div>'
 }
 function builder(){
- return '<div class="builder card"><section class="hero"><div class="heroInner"><h1>Build your study roadmap</h1><p>From your syllabus to a day-by-day plan.</p></div></section>'+
+ return '<div class="builder card"><section class="hero"><div class="heroInner"><h1>Build your study roadmap</h1><p>From your syllabus to a day-by-day plan.</p>'+(!st.plans.length?B('demo',I('play',16)+'Explore a sample plan','','btn glass demoLink'):'')+'</div></section>'+
  '<form id="builderForm"><div class="inputs"><div class="lookup"><label for="examEntry">Exam name</label><div class="combo">'+I('search',19)+'<input id="examEntry" autocomplete="off" role="combobox" aria-controls="matches" aria-autocomplete="list" aria-expanded="false" required maxlength="100" placeholder="Search '+examsList.length+' exams or type your own">'+ic('showExams','down','Browse exam names')+'</div><div id="matches" role="listbox" hidden></div></div>'+
  '<label>Exam date<input type="date" id="examDay" min="'+add(now,1)+'" max="'+add(now,3652)+'" required></label></div>'+
  '<div class="examples"><span>Try</span>'+['UPSC CSE','NEET UG','SSC CGL','GATE','CAT','AMUEEE'].map((n,i)=>B('selectExam',n,i?n:'UPSC Civil Services Examination (CSE)','chip')).join('')+'</div>'+
@@ -19,7 +19,7 @@ function builder(){
  '<details id="options"><summary>'+I('gear',18)+'<b>Study preferences</b><span id="defaults"></span>'+I('down',17)+'</summary><div class="preferences">'+
  pair(select('passes','Syllabus passes',[[0,'Automatic · up to 2'],[1,'1 · Learn'],[2,'2 · Learn & revise'],[3,'3 · Add practice'],[4,'4 · Add recall']],0),select('buffer','Clear days before exam',[['auto','Automatic · up to 5'],...[0,1,2,3,4,5,6,7,10,14].map(n=>[n,n+' days'])],'auto'))+
  (st.plans.length?text('Study time is shared across exams. Edit your week under Availability.'):pair(num('weekday','Minutes per weekday',st.week[0],0,900,5),num('weekend','Minutes per weekend day',st.week[6],0,900,5)))+
- cb('reviews','Add short practice on spare study days',true)+'</div></details>'+
+ cb('reviews','Add short practice on spare study days',true)+(!st.plans.length&&!st.blocks.length?cb('campus','Include a campus routine',false)+text('Adds weekday classes, meals, gym and one hour each for programming and semester revision. Edit all times under Tools.'):'')+'</div></details>'+
  '<p id="buildError" role="alert" class="err"></p><div id="previewText" class="hint"></div>'+
  '<div class="buildFoot"><span>'+I('check',17)+'Your syllabus stays on this device</span><button id="generate" class="btn primary" type="submit">'+I('map')+'Generate roadmap</button></div></form></div>'
 }
@@ -73,6 +73,22 @@ function startBuilder(){
  form.onfocusout=ev=>{if(!ev.relatedTarget?.closest('.lookup')&&!ev.target.closest('#matches'))closeList()}
  form.querySelector('.lookup').onfocusout=ev=>{if(ev.relatedTarget&&!ev.relatedTarget.closest('.lookup'))closeList()}
  document.onpointerdown=ev=>{if(!ev.target.closest('.lookup'))closeList()}
+ function proposeRoadmap(groups){
+   const x=makePlan(entry.value.trim(),now);x.exam=exam.value;x.subjects=toSubjects(groups);x.reviews=el.reviews.checked
+   const budget=week();ensure(sum(budget)>0,'Set some available time in Study preferences.')
+   const n=sum(groups.map(g=>g.topics.length))
+   const setup=setupWeek(budget)
+   const m=autoSet(setup,x,n,+el.passes.value,el.buffer.value)
+   const proposed={...setup,plans:[...st.plans,x]}
+   if(n<500&&n*x.passes*10<sum(budget)*(gap(now,x.exam)+7)/7){
+    for(let k=m;k>10;k-=5){
+     const result=allocate(proposed,now)
+     if(!result.byPlan[x.id].missing.length)break
+     for(const s of x.subjects)for(const t of s.topics)t.min=k-5
+    }
+   }
+   return {x,n,setup,proposed}
+ }
  function update(){
   let defaults=el.passes.value==='0'?'Automatic passes':el.passes.value+' passes'
   $('defaults').textContent=defaults+' · '+(el.buffer.value==='auto'?'Up to 5':el.buffer.value)+' clear days'
@@ -82,12 +98,27 @@ function startBuilder(){
    const groups=outline.parse(raw.value,previousCSV),n=sum(groups.map(g=>g.topics.length))
    $('parseStats').textContent=groups.length+' sections · '+n+' topics · Edit the list above to correct any issues.'
    if(valid(exam.value)&&exam.value>now){
-    const x=makePlan('',now);x.exam=exam.value
-    const m=autoSet({...st,week:week()},x,n,+el.passes.value,el.buffer.value)
-    $('previewText').textContent='Plan through '+fmt(cutoff(x))+' · '+x.passes+(x.passes===1?' pass':' passes')+' · '+m+' min per first pass topic'
+    if(n>=500||gap(now,exam.value)>740){
+     const x=makePlan('',now);x.exam=exam.value
+     const m=autoSet(setupWeek(week()),x,n,+el.passes.value,el.buffer.value)
+     $('previewText').textContent='Plan through '+fmt(cutoff(x))+' · '+x.passes+(x.passes===1?' pass':' passes')+' · '+m+' min per first pass topic'
+     return
+    }
+    const {x,proposed}=proposeRoadmap(groups)
+    const q=allocate(proposed,now),result=q.byPlan[x.id],first=result.placed[0]
+    const times=Array.from({length:Math.min(7,gap(now,x.exam))},(_,i)=>{
+     const d=add(now,i),rows=q.get(d).rows.filter(t=>t.pid===x.id)
+     return {d,min:sum(rows.map(r=>r.min))}
+    })
+    const peak=Math.max(1,...times.map(t=>t.min))
+    $('previewText').innerHTML='<div class="forecastWeek">'+row('<b>First week preview</b>','<span>'+x.passes+(x.passes===1?' pass':' passes')+' · '+x.buffer+' clear days</span>')+
+    '<div class="miniForecast">'+times.map(t=>'<div title="'+fmt(t.d)+'"><small>'+hrs(t.min)+'</small><span style="height:'+Math.max(3,Math.round(t.min*34/peak))+'px"></span><small>'+weekdays[wd(t.d)]+'</small></div>').join('')+'</div>'+
+    (first?'<b>Start '+short(first.day)+' · '+E(first.name)+'</b><br>':'')+'Study through '+fmt(cutoff(x))+' · '+x.subjects[0].topics[0].min+' min per first pass topic'+
+    (q.missing.length?'<p class="red">'+q.missing.length+' sessions across your plans won’t fit. Try more minutes or fewer passes.</p>':'')+'</div>'
    }
   }catch(e){$('parseStats').textContent=e.message}
  }
+ function setupWeek(budget){const state={...st,week:budget};return el.campus?.checked?Life.addPreset(state):state}
  function week(){return el.weekday?st.week.map((v,i)=>i<5?+el.weekday.value:+el.weekend.value):st.week}
  function source(v){
   mode=v
@@ -140,7 +171,7 @@ function startBuilder(){
    case 'original':if(previousRaw){raw.value=previousRaw;previousCSV=/\.csv$/i.test(fileName);source('paste');update()}break
   }
  }
- form.oninput=()=>{error('');clearTimeout(timerUpdate);timerUpdate=setTimeout(()=>{if(form.isConnected)update()},180)}
+ form.oninput=()=>{error('');clearTimeout(timerUpdate);timerUpdate=setTimeout(()=>{if(form.isConnected)update()},275)}
  form.onsubmit=ev=>{
   ev.preventDefault();closeList()
   if(loading)return
@@ -151,20 +182,9 @@ function startBuilder(){
    ensure(raw.value.trim()&&(mode==='paste'||fileName),'Upload a syllabus or choose Paste text to enter your topics.')
    ensure(st.plans.length<30,'Export and remove an old exam before adding a 31st plan.')
    const groups=outline.parse(raw.value,previousCSV)
-   const x=makePlan(entry.value.trim(),now);x.exam=exam.value;x.subjects=toSubjects(groups);x.reviews=el.reviews.checked
-   const budget=week();ensure(sum(budget)>0,'Set some available time in Study preferences.')
-   const n=sum(groups.map(g=>g.topics.length))
-   const m=autoSet({...st,week:budget},x,n,+el.passes.value,el.buffer.value)
-   const proposed={...st,week:budget,plans:[...st.plans,x]}
-   if(n<500&&n*x.passes*10<sum(budget)*(gap(now,x.exam)+7)/7){
-    for(let k=m;k>10;k-=5){
-     const result=allocate(proposed,now)
-     if(!result.byPlan[x.id].missing.length)break
-     for(const s of x.subjects)for(const t of s.topics)t.min=k-5
-    }
-   }
+   const {x,n,setup}=proposeRoadmap(groups)
    boardStart=now;date=now;document.onpointerdown=null
-   change(()=>{st.week=budget;st.plans.push(x);st.active=x.id},'Roadmap generated from '+n+' topics','board')
+   change(()=>{Object.assign(st,setup);st.plans.push(x);st.active=x.id},'Roadmap generated from '+n+' topics','board')
    window.scrollTo({top:0})
   }catch(e){error(e.message)}
  }

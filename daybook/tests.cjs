@@ -1,6 +1,6 @@
 const assert=require('node:assert/strict'),Planner=require('./dist/engine.js').Planner,fs=require('node:fs')
 const {fresh,add,wd,cutoff,keyOf,uid,allocate,tasks,sum}=Planner
-const src=['models','exams','syllabus','builder','app'].map(f=>fs.readFileSync('./dist/'+f+'.js','utf8')).join('\n;\n')
+const src=['life','models','exams','syllabus','builder','app'].map(f=>fs.readFileSync('./dist/'+f+'.js','utf8')).join('\n;\n')
 const {makePlan,makeSubject,autoSet,examsList,lookup,validate,outline,parseLines}=new Function('Planner','document','localStorage','window','setInterval','navigator',src.slice(0,src.lastIndexOf('\nrender()'))+';now="2026-12-31";return {makePlan,makeSubject,autoSet,examsList,lookup,validate,outline,parseLines}')(Planner,{getElementById(){return {}},addEventListener(){}},{getItem(){}},{addEventListener(){}},()=>{},{})
 let tests=0,days=0
 function verify(s,now){

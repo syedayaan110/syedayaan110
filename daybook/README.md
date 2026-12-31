@@ -4,6 +4,20 @@ A public, browser-local exam planner. A new visitor supplies three things — an
 
 [Open Daybook](https://daybook-exam-planner.vercel.app/) · [Practice library](https://daybook-exam-planner.vercel.app/#practice) · [Provider proposals](https://daybook-exam-planner.snugmill256.chatgpt.site/partners.html)
 
+## Daily dashboard
+
+[Explore the temporary demo](https://daybook-exam-planner.vercel.app/#demo) to try the tools without saving sample data. Exit the demo to return to your own planner. The appearance setting belongs to your browser.
+
+- **First week preview** updates as you edit the date, syllabus and study preferences. Large outlines with at least 500 topics or dates more than 740 days away get a lighter estimate. The complete roadmap is calculated on submission.
+- **Planner** combines commitments, completed work and upcoming study sessions in chronological order. The active exam controls new tasks, notes and exam-specific views. Changing exam does not hide other commitments.
+- **Adjust day** previews moved sessions and remaining backlog across exams. Override exam minutes, change the schedule or limit work to the time left today. Apply to up to 366 days. Reset a date to restore its normal budget. Existing events take priority. The preview counts required sessions that change dates, excluding optional practice.
+- **Tools** manages weekly blocks, a campus template, attendance, assignments, notes, reminders, reviews and multiple deadlines. The optional campus preset reserves one hour each for coding and semester revision alongside the exam budget. Its hours and 20 introductory Python lessons are editable. A study goal advances by completed days. Classes can be skipped on holidays. Overlapping commitments pause unfinished goals.
+- **Assignments** use one uninterrupted block between the start and due date. Unplaced assignments appear in the backlog. Dates must precede the exam.
+- **Attendance** uses opening counts plus explicit daily logs. Logging the same course and date replaces that day's counts. Targets are user-defined, not an interpretation of campus policy. Download the register as CSV.
+- **Notebook** can convert a saved note or mock correction into a question and answer. Review intervals are 1, 3, 7, 14, 30 and 60 days with a one-day retry after a miss. The queue is separate from the time budget.
+- **Progress** shows the last 84 days of activity, streaks, test trends and an optional percentage target. Completed minutes reflect checked sessions and logged recurring goals.
+- **Settings** offers System, Light, Dark and AMOLED. Daily browser reminders work while the app is open. Export a calendar file for reminders from a calendar app. Plans remain local. JSON backups carry the new fields, and prior public Daybook v1 backups remain supported.
+
 ## Practice
 
 The practice library includes seven official resources for mock tests and previous papers. It suggests matches by exam name and supports full-library search. Students with a plan can add a timed paper to a study day, log a score, check their own recall and turn missed topics into a revision task. Official links are independent references. They do not represent commercial partnerships.
@@ -12,7 +26,7 @@ Read [PARTNERS.md](PARTNERS.md) for collaboration formats and campaign configura
 
 ## Deploy
 
-Run all commands inside the **daybook** folder. Use Node 22 or later. Run `node tests.cjs` and `node practice-tests.cjs`. There is no package installation.
+Run all commands inside the **daybook** folder. Use Node 22 or later. Run `node tests.cjs`, `node practice-tests.cjs` and `node studio-tests.cjs`. There is no package installation.
 
 - **Vercel community build.** Set the project root to the daybook directory. The included vercel.json builds with `node build-free.cjs` into **public**. The build recreates this generated folder with free planner features, no partnership page and no paid offers. To inspect the community build locally run `python3 -m http.server 8080 --directory public`.
 - **Partnership edition.** Point an eligible static host at **dist**. The current proposal link uses the maintainer’s public LinkedIn profile. Change it and the contact name in dist/partners.html if you fork the site. Use the provided configuration only for campaigns you have permission to promote.

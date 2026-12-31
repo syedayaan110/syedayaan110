@@ -26,7 +26,7 @@ function tasks(p){
  }
  for(const x of p.extra){
   const s=subject(p,x.sid)
-  out.push({key:x.id,pid:p.id,sid:x.sid,label:s?.name||'General',color:s?.color??5,r:-1,type:'Custom',name:x.name,min:x.min,note:x.note||'',day:x.day,...p.edits[x.id]})
+  out.push({key:x.id,pid:p.id,sid:x.sid,label:s?.name||'General',color:s?.color??5,r:-1,type:x.due?'Assignment':'Custom',due:x.due,name:x.name,min:x.min,note:x.note||'',day:x.day,...p.edits[x.id]})
  }
  return out
 }
@@ -34,11 +34,25 @@ function cut(f,a,b){
  if(a>=b)return f
  return f.flatMap(([x,y])=>a>=y||x>=b?[[x,y]]:[[x,Math.min(y,a)],[Math.max(x,b),y]].filter(([u,v])=>u<v))
 }
-const holds=(state,d)=>state.blocks.filter(b=>b.days.includes(wd(d))).concat(state.events.filter(x=>d>=x.from&&d<=x.to))
+function holds(state,d){
+ const kind=state.overrides?.[d]?.kind
+ const events=state.events.filter(x=>d>=x.from&&d<=x.to)
+ const classes=state.blocks.filter(b=>b.role==='class')
+ const useDay=kind==='college'&&!classes.some(b=>b.days.includes(wd(d)))?classes[0]?.days[0]:wd(d)
+ const items=state.blocks.filter(b=>b.role==='class'?kind!=='holiday'&&kind!=='rest'&&b.days.includes(useDay):b.days.includes(wd(d)))
+  .map(b=>b.role==='class'&&kind==='short'?{...b,b:Math.min(b.b,780)}:b).filter(b=>b.a<b.b)
+ const fixed=items.filter(b=>b.role!=='study').concat(events)
+ const practice=[]
+ for(const b of items.filter(b=>b.role==='study')){
+  if(b.log?.[d]||(kind!=='rest'&&b.a>=(state.overrides?.[d]?.after||0)&&!fixed.concat(practice).some(x=>x.a-x.pad<b.b+b.pad&&b.a-b.pad<x.b+x.pad)))practice.push(b)
+ }
+ return [...fixed,...practice].sort((a,b)=>a.a-b.a)
+}
 function capacity(s,d){
- let f=[[s.open,s.close]],h=holds(s,d)
+ const custom=s.overrides?.[d],from=Math.max(s.open,custom?.after||0)
+ let f=from<s.close?[[from,s.close]]:[],h=holds(s,d)
  for(let x of h)f=cut(f,Math.max(0,x.a-x.pad),Math.min(1440,x.b+x.pad))
- let cap=Math.min(s.week[wd(d)],sum(f.map(([a,b])=>b-a)))
+ let cap=Math.min(custom?.cap??s.week[wd(d)],sum(f.map(([a,b])=>b-a)))
  return {d,f,h,cap,left:cap,rows:[]}
 }
 function allocate(state,now=today()){
@@ -86,12 +100,13 @@ function allocate(state,now=today()){
  // A date chosen by the student takes precedence over automatic milestones.
  for(let m of ordered){
   m.auto=[]
-  for(let t of m.pending){
+  for(let t of [...m.pending].sort((a,b)=>(a.due||'9999').localeCompare(b.due||'9999'))){
    if(!t.day){m.auto.push(t);continue}
    let d=[t.day,m.begin].sort().pop()
    if(t.tid)for(let r=0;r<t.r;r++){const prev=m.fixed.get(t.tid+'_'+r);if(prev&&prev>d)d=prev}
-   while(d<m.p.exam&&!fit(get(d),t))d=add(d,1)
-   if(d<m.p.exam)place(m,t,get(d));else fail(m,t)
+   const stop=t.due&&t.due<m.p.exam?add(t.due,1):m.p.exam
+   while(d<stop&&!fit(get(d),t))d=add(d,1)
+   if(d<stop)place(m,t,get(d));else fail(m,t)
   }
   m.total=sum(m.auto.map(t=>t.min))
   // Keep the pace anchored to the last actual study day, including missed opportunities.

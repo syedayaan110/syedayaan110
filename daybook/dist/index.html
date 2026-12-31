@@ -8,13 +8,13 @@
 <meta name="description" content="Enter any exam name and date, upload your syllabus and generate an editable day-by-day study roadmap.">
 <meta name="theme-color" content="#126452"><link rel="icon" href="mark.svg">
 <link rel="manifest" href="app.webmanifest"><link rel="preload" href="DMSans_700Bold.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="app.css">
-<script>try{document.documentElement.dataset.theme=localStorage.getItem('studytheme')||'light'}catch{}</script>
+<link rel="stylesheet" href="app.css"><link rel="stylesheet" href="studio.css">
+<script>try{let t=localStorage.getItem('studytheme')||'system',r=document.documentElement;r.dataset.theme=t==='black'||t==='dark'||t==='system'&&matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light';r.dataset.ink=t}catch{}</script>
 </head>
 <body>
 <header id="top"></header><main id="app"></main>
 <noscript>Enable JavaScript to build a study plan. Your schedule is calculated in this browser.</noscript>
 <dialog id="modal" aria-labelledby="mt"></dialog>
 <div id="toast" role="status" hidden></div><div id="float"></div><input hidden type="file" id="file" accept=".json,application/json">
-<script src="engine.js"></script><script src="models.js"></script><script src="exams.js"></script><script src="syllabus.js"></script><script src="edition.js"></script><script src="catalog.js"></script><script src="practice.js"></script><script src="builder.js"></script><script src="app.js"></script>
+<script src="engine.js"></script><script src="life.js"></script><script src="models.js"></script><script src="exams.js"></script><script src="syllabus.js"></script><script src="edition.js"></script><script src="catalog.js"></script><script src="practice.js"></script><script src="builder.js"></script><script src="studio.js"></script><script src="app.js"></script>
 </body></html>

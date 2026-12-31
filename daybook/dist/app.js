@@ -49,7 +49,7 @@ let now=today(),date=now,page='home',st,plan,p,model,viewMonth=now,editDraft,bac
 try{let stored=localStorage.getItem(key);if(stored)st=validate(JSON.parse(stored))}catch{localOK=false}
 st=st||fresh()
 if(st.plans.length===1&&st.plans[0].sample)st=fresh()
-function save(){try{localStorage.setItem(key,JSON.stringify(st));localOK=true}catch{localOK=false}}
+function save(){if(demoState)return;try{localStorage.setItem(key,JSON.stringify(st));localOK=true}catch{localOK=false}}
 function notify(s,allow=false){let t=$('toast');t.innerHTML=E(s)+(allow?link('undo','Undo'):'');t.hidden=false;clearTimeout(toastHandle);toastHandle=setTimeout(()=>t.hidden=true,6000)}
 function change(fn,msg='Roadmap updated',go){
  generation?.abort()
@@ -68,9 +68,10 @@ function progress(a,b,color){return '<div class="bar"><div class="'+(color===und
 function header(){
  if(creating()){$('top').innerHTML=builderHeader();return}
  const dark=document.documentElement.dataset.theme==='dark'
- $('top').innerHTML='<div class="wrap head">'+B('page','<img src="mark.svg" width="36" alt="">Daybook','home','brand')+'<nav>'+[['home','calendar','Planner'],['syll','book','Syllabus'],['stats','chart','Progress']].map(([v,n,l])=>B('page',I(n)+l,v,'nav '+(page===v||page==='board'&&v==='home'?'active':''))).join('')+B('practice',I('target')+'Practice','','nav practiceNav')+'</nav><div class="headActions">'+ic('theme',dark?'sun':'moon',dark?'Light mode':'Dark mode','', 'icon',20)+ic('settings','gear','Settings','','icon',20)+B('new',I('plus',19)+'New exam','','btn primary')+'</div></div>'
+ $('top').innerHTML='<div class="wrap head">'+B('page','<img src="mark.svg" width="36" alt="">Daybook','home','brand')+'<nav>'+[['home','calendar','Planner'],['syll','book','Syllabus'],['stats','chart','Progress']].map(([v,n,l])=>B('page',I(n)+l,v,'nav '+(page===v||page==='board'&&v==='home'?'active':''))).join('')+B('practice',I('target')+'Practice','','nav practiceNav')+B('page',I('planner')+'Tools','tools','nav '+(page==='tools'?'active':''))+'</nav><div class="headActions">'+ic('theme',dark?'sun':'moon',dark?'Light mode':'Dark mode','', 'icon',20)+ic('settings','gear','Settings','','icon',20)+B('new',I('plus',19)+(demoState?'Start my plan':'New exam'),'','btn primary')+'</div></div>'
 }
 function hero(){
+ if(page==='home')return dayHero()
  let n=gap(now,p.exam)
  return '<section class="hero"><div class="heroInner">'+group(B('switch',I('flag',16)+'<span>'+ (st.plans.length>1?st.plans.length+' exams':'Exam roadmap')+'</span>'+I('down',15),'','switch'),p.sample?'<span class="sample">Sample plan</span>':'')+
  '<h1>'+E(p.name)+'</h1><div class="heroMeta">'+I('calendar',17)+fmt(p.exam)+'<i></i>'+I('time',17)+(n>0?n+' days left':n===0?'Exam today':'Exam passed')+'</div><div class="heroActions">'+(page==='board'?B('page',I('calendar')+'Daily planner','home','btn primary'):B('board',I('map')+'View roadmap','','btn primary'))+B('editExam',I('edit',16)+'Edit exam','','btn glass')+'</div></div></section>'
@@ -90,17 +91,6 @@ function sess(t,compact=false){
  '<b class="'+tint(t.color)+'">'+E(t.label)+'</b><i>·</i>'+E(t.type)+(t.complete?'':'<i>·</i>'+when(t.at))+(t.pid!==p.id?' · '+E(getPlan(t.pid).name):'')+'</span></span>',k,'taskDetail')+
  '<div class="duration">'+I('clock',15)+hrs(t.min)+'</div>'+(t.complete?'<span class="doneMark">'+I('check',16)+'</span>':ic('focus','play','Focus on '+t.name,k,'icon startBtn',16))+ic('detail','dots','Options for '+t.name,k,'icon more',18)+'</div>'
 }
-function study(){
- const a=plan.get(date),list=a.rows,n=list.filter(t=>t.complete).length
- const note=p.notes[date],exams=st.plans.filter(x=>x.exam===date)
- let rest=a.cap===0,special=exams.map(x=>I('flag')+E(x.name)+' · Exam day').concat(a.h.map(x=>E(x.name)+(x.b-x.a<1440?' · '+when(x.a)+' – '+when(x.b):'')))
- const none=rest?'Time off':date<now?'No sessions logged':date>=p.exam?'No scheduled sessions':date>model.end?'Revision buffer':date<p.start?'Your plan starts '+short(p.start):'No sessions scheduled'
- return '<div class="card daycard">'+calendarStrip()+'<div class="todayhead">'+row('<h2>'+(date===now?'Today’s plan':short(date)+' · Study plan')+'</h2>',B('task',I('plus',17)+'Add task','','btn sm'))+
- '<div class="muted">'+(list.length?n+' of '+list.length+' complete &nbsp;·&nbsp; '+hrs(sum(list.map(x=>x.min)))+' planned':'No tasks')+(st.plans.length>1?' · All exams':'')+'</div></div>'+
- special.map(x=>'<div class="stripe">'+x+'</div>').join('')+
- (list.length?list.map(t=>sess(t)).join(''):'<div class="empty">'+I('coffee',26)+'<h3>'+none+'</h3>'+text(rest?'Study time is blocked on this day.':'Use the time to rest or add a task of your own.')+'</div>')+
- '<div class="dayfoot">'+row(B('note',I('note',16)+(note?'Edit notes':'Daily notes'),'','link'),B('rest',I('coffee',16)+(dayOff()?'Restore study day':'Take day off'),'','link'))+(note?'<p class="note">'+E(note)+'</p>':'')+'</div></div>'
-}
 function overview(){
  let count=complete(model),den=total(model),pct=percent(model)
  return '<aside class="stack"><div class="card pad"><div class="heading">'+I('target',22)+'<h2>Exam progress</h2></div><div class="summary"><div class="ring" style="--pc:'+pct+'%"><b>'+pct+'%</b></div><div><strong>'+count+' of '+den+' sessions</strong>'+text((den-count)+' remaining · '+p.passes+' pass'+(p.passes===1?'':'es'))+'</div></div><div class="subjects">'+p.subjects.map(s=>{
@@ -115,18 +105,20 @@ function render(){
  if(timer&&!plan.byPlan[timer.v.split(':')[0]]?.pending.some(t=>join(t)===timer.v))timer=null
  if(!timer)$('float').innerHTML=''
  let html=!localOK?'<div class="alert">Browser storage unavailable or unreadable. Export a backup before leaving.</div>':''
+ if(demoState)html+='<div class="demoNotice">'+row('<b>Sample plan · Changes are temporary</b>',B('exitDemo','Exit sample','','btn sm'))+'</div>'
  if(creating())html+=builder()
  else{
   html+=hero()
   if(plan.missing.length)html+='<div class="alert">'+I('info')+plan.missing.length+' sessions need time before their deadlines. '+link('overflow','Review backlog')+'</div>'
-  if(page==='home')html+='<div class="layout">'+study()+overview()+'</div>'
+  if(page==='home')html+='<div class="layout">'+dayAgenda()+sidePanel()+'</div>'
   if(page==='syll')html+=syllabus()
-  if(page==='stats')html+=stats()
+  if(page==='stats')html+=insights()+stats()
+  if(page==='tools')html+=toolsPage()
   if(page==='board')html+=roadmap()
  }
  $('app').classList.toggle('setupMode',creating())
- $('app').innerHTML=html+'<footer>'+row('<span>Daybook · Saved in this browser</span>',group(partnershipLink(),link('settings','Settings & backups'),link('help','How it works'),link('privacy','Privacy')))+'</footer>'
- if(creating())startBuilder()
+ $('app').innerHTML=html+'<footer>'+row('<span>Daybook · '+(demoState?'Sample only':'Saved in this browser')+'</span>',group(partnershipLink(),link('settings','Settings & backups'),link('help','How it works'),link('privacy','Privacy')))+'</footer>'
+ if(creating())startBuilder();clockRefresh()
 }
 function syllabus(){
  return '<div class="sectionTitle">'+row('<h2>Syllabus</h2>',group(B('bulk',I('plus')+'Paste topics'),B('subject',I('plus')+'Subject','','btn primary')))+text('Edit a topic to change its workload, priority and study notes. Each checkmark records one pass.')+'</div><div class="syllGrid">'+p.subjects.map(s=>{
@@ -246,12 +238,13 @@ function calendar(){
  return B('date',Number(d.slice(-2))+'<small>'+(exam?I('flag',11):!x.cap?I('coffee',11):x.rows.length?x.rows.length:'')+'</small>',d,'mday '+(d===date?'selected ':d.slice(0,7)!==start.slice(0,7)?'outside ':'')+(exam?'exam':''),long(d))}).join('')+'</div>'+text('Small numbers show sessions. Flags mark exams. Cups mark days off.')+dateField('jump','Jump to a date',date),f=>goDate(f.jump),'Go to date',B('today','Today'))
 }
 function findTask(v){
- const [pid,k]=v.split(':'),m=plan.byPlan[pid];return [...m.done,...m.placed,...m.all].find(x=>x.key===k)
+ const [pid,k]=v.split(':'),m=plan.byPlan[pid];if(!m)return null;return [...m.done,...m.placed,...m.all].find(x=>x.key===k)
 }
 const join=t=>t.pid+':'+t.key
 function lesson(v){
  const t=findTask(v)
  if(t.complete)return taskForm(v)
+ if(t.due)return assignmentEditor(t.pid+':'+t.key)
  const n=t.min,first=Math.max(2,Math.round(n*.2)),last=Math.max(2,Math.round(n*.2)),practice=n-first-last
  const name='<b>'+E(t.name)+'</b>'
  const practical=/lab|programming|algorithms|coding|software/i.test(t.label)
@@ -273,6 +266,7 @@ function lesson(v){
 }
 function taskForm(v='',test){
  let t=v?findTask(v):null,x=t?getPlan(t.pid):p,custom=t?.r===-1
+ if(t?.due&&!t.complete)return assignmentEditor(v)
  let fixed=custom||!t||!!x.edits[t.key]?.day,day=t?.day||date
  if(day<now||day<x.start||day>=x.exam)day=x.start>now?x.start:now
  let session=t?.at!=null?fmt(t.day)+' · '+when(t.at)+' – '+when(t.at+t.min):'Unscheduled'
@@ -295,8 +289,9 @@ function taskForm(v='',test){
  if(el.when){el.when.onchange=()=>{el.day.disabled=$('dated').hidden=el.when.value==='auto'};el.when.onchange()}
 }
 function mark(v){
- let t=findTask(v),x=getPlan(t.pid)
+ let t=findTask(v)
  if(!t)return
+ const x=getPlan(t.pid)
  const was=x.done[t.key]
  change(()=>{
  if(t.practice)x.extra.push({id:t.key,sid:t.sid,name:t.name,min:t.min,day:t.day,note:t.note})
@@ -316,6 +311,8 @@ function remove(v){
  if(type==='plan'){st.plans=st.plans.filter(x=>x.id!==id);st.active=st.plans[0]?.id||'';page='home';date=now}
  if(type==='subject'){p.subjects=p.subjects.filter(x=>x.id!==id);for(let a of p.extra)if(a.sid===id)a.sid=''}
  if(type==='topic'){let a=subject(p,id);a.topics=a.topics.filter(x=>x.id!==k)}
+ if(type==='course')st.courses=st.courses.filter(x=>x.id!==id)
+ if(type==='card')p.deck=p.deck.filter(x=>x.id!==id)
  if(type==='event')st.events=st.events.filter(x=>x.id!==id)
  if(type==='block')st.blocks=st.blocks.filter(x=>x.id!==id)
  if(type==='test')p.scores=p.scores.filter(x=>x.id!==id)
@@ -395,11 +392,12 @@ function validate(s){
   for(let [d,n] of Object.entries(x.notes))ok(dateOK(d)&&str(n))
   for(let t of x.scores)ok(id(t.id)&&str(t.name)&&str(t.note)&&dateOK(t.day)&&Number.isFinite(t.max)&&Number.isFinite(t.score)&&t.max>0)
  }
+ Life.saved(s,{ok,obj,id,integer,str,dateOK})
  ok(!s.plans.length||seen.has(s.active))
  return s
 }
 function settings(){
- dialog('Settings',row('<h3>Appearance</h3>',B('theme',document.documentElement.dataset.theme==='dark'?'Light mode':'Dark mode'))+group(B('availability','Study hours'),B('events','Events & days off'))+'<hr><h3>Backups</h3>'+text('Each browser saves a separate plan on this device. Export before clearing browser data or switching devices. Anyone using this browser profile can see your plans.')+
+ dialog('Settings',displaySettings()+group(B('availability','Study hours'),B('events','Events & days off'))+'<hr><h3>Backups</h3>'+text('Each browser saves a separate plan on this device. Export before clearing browser data or switching devices. Anyone using this browser profile can see your plans.')+
  group(B('backup',I('save')+'Export backup'),B('import','Import backup'))+(p?'<hr><h3>Calendar reminders</h3>'+text('Export scheduled sessions and the exam date for '+E(p.name)+'. The file is a snapshot in local time. Replace it in your calendar when the plan changes.')+B('ics','Download calendar (.ics)'):'')+'<hr>'+link('help','How planning works'))
 }
 $('file').onchange=async ev=>{
@@ -411,14 +409,14 @@ $('file').onchange=async ev=>{
  dialog('Replace your plans?',text('This backup includes '+newState.plans.length+' exams. Importing replaces all exams and events on this browser.'),()=>change(()=>{st=newState;date=now},'Backup imported','home'),'Import backup')
  }catch{dialog('Unable to import',text('Choose a valid Daybook JSON backup under 5 MB. Your plans are unchanged.'))}
 }
-function goDate(d){if(!valid(d))return;modal.close();page='home';date=d;render()}
+function goDate(d){if(!valid(d))return;const scroll=page!=='home';modal.close();page='home';date=d;render();if(scroll)window.scrollTo({top:0})}
 function goPage(v){generation?.abort();document.onpointerdown=null;page=v;boardStart=now;modal.close();render();window.scrollTo({top:0})}
 function act(a,v){
  switch(a){
  case 'paperResult':{const t=findTask(v);if(t)scoreForm('',getPlan(t.pid),t.name.slice(0,100));break}
  case 'practice':case 'schedulePaper':case 'recallSetup':case 'recallMark':case 'revisit':practiceAction(a,v);break
  case 'privacy':dialog('Your data in Daybook','<h3>Your plans stay in this browser</h3>'+text('Daybook reads syllabi on your device. Topics, schedules, notes and scores are saved in this browser profile. Other people who use the same profile can see them. Export a backup in Settings before clearing site data or changing devices.')+'<h3>When you follow a link</h3>'+text('The hosting provider handles normal web requests. Practice sites have their own privacy rules. We never add your file, exam name, score or schedule to outgoing links.'+(daybookEdition.inquiries?' Sponsored links are labelled. A partner may receive a campaign code when you choose to visit.':'') )+'<h3>Deleting data</h3>'+text('Clear this website’s data in your browser to erase all local plans and cached files.'));break
- case 'new':choose();break
+ case 'new':if(demoState){endDemo();if(st.plans.length)choose();break}choose();break
 
  case 'editExam':editExam();break
  case 'switch':dialog('Your exams',st.plans.map(x=>B('pick','<div><strong>'+E(x.name)+'</strong>'+text(fmt(x.exam)+' · '+percent(plan.byPlan[x.id])+'% complete')+'</div>'+I(x.id===p.id?'check':'right'),x.id,'choice')).join('')+B('new',I('plus')+'New exam','','btn primary wide'));break
@@ -436,8 +434,8 @@ function act(a,v){
  case 'topic':topicForm(v);break
  case 'availability':availability();break
  case 'events':events();break
- case 'event':case 'block':eventForm(v,a==='block');break
- case 'rest':rest();break
+ case 'event':case 'block':if(a==='block')routineEditor(v);else eventForm(v,false);break
+ case 'rest':if(!dayOff()&&st.overrides?.[date]?.kind==='rest')studioAction('resetDay');else rest();break
  case 'lesson':lesson(v);break
  case 'task':case 'detail':taskForm(v);break
  case 'reviewTest':taskForm('',p.scores.find(x=>x.id===v));break
@@ -449,10 +447,10 @@ function act(a,v){
  case 'del':remove(v);break
  case 'overflow':dialog('Backlog',text('These sessions could not fit. Increase your time, shorten a session or change the deadline. Check whether earlier passes are complete.')+group(B('availability','Study hours'),B('editExam','Edit current exam'))+plan.missing.map(t=>B('detail','<div><strong>'+E(t.name)+'</strong>'+text(E(getPlan(t.pid).name)+' · '+t.type+' · '+hrs(t.min))+'</div>'+I('edit'),join(t),'choice')).join(''));break
  case 'settings':settings();break
- case 'theme':{let val=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=val;try{localStorage.setItem('studytheme',val)}catch{}header();if(modal.open)settings();break}
+ case 'theme':setAppearance(document.documentElement.dataset.theme==='dark'?'light':'dark');break
  case 'undo':if(undo){st=JSON.parse(undo);undo=null;modal.close();save();render();notify('Change undone')}break
  case 'backup':download('Daybook-'+now+'.json',JSON.stringify(st,null,2),'application/json');break
- case 'import':$('file').click();break
+ case 'import':if(demoState){notify('Exit the sample before importing your plans.');modal.close();break}$('file').click();break
  case 'ics':ics();break
  case 'print':{
  const ps=document.createElement('section');ps.className='print';ps.innerHTML='<h1>'+E(p.name)+'</h1>'+text('Exam on '+fmt(p.exam)+' · '+model.missing.length+' unscheduled sessions')+[...model.done,...model.placed].sort((a,b)=>a.day.localeCompare(b.day)||a.at-b.at).map(t=>'<p>'+fmt(t.day)+' · '+when(t.at)+' · '+E(t.label)+' · '+E(t.name)+' ('+t.type+', '+hrs(t.min)+')'+(t.complete?' ✓':'')+'</p>').join('')+model.missing.map(t=>'<p>Unscheduled · '+E(t.name)+' · '+t.type+'</p>').join('');document.body.append(ps);window.print();ps.remove();break
@@ -463,12 +461,15 @@ function act(a,v){
  case 'finished':timer=null;tick();mark(v);break
  case 'stop':timer=null;tick();modal.close();break
  case 'close':modal.close();break
+ default:studioAction(a,v);break
  case 'help':dialog('How planning works','<h3>Start with your exam</h3>'+text('Choose or type any exam, enter the date and upload your syllabus. English text recognition is available for images and scanned pages. You can also paste text. Check the extracted list before generating a plan. Names are search suggestions only. Your syllabus determines what you study.')+'<h3>Manage a shared week</h3>'+text('Set your daily minutes and free hours under Availability. Block classes and events under Schedule. Your daily list combines exams. Switch exams above the title to change the syllabus, progress and roadmap.')+'<h3>Keep your plan realistic</h3>'+text('By default, Daybook chooses up to two passes and up to five clear days based on available time. Practice on spare days uses topics from earlier sessions. Change these options in Edit exam. Automatic sessions are placed before your clear days. Manually dated tasks can use those days. Earlier deadlines and chosen dates get priority. Each session needs one uninterrupted slot. If it won’t fit, review Backlog. The day is planned as a whole, so adjust hours or block past time for a late start.')+'<h3>Record your work</h3>'+text('Check off a task when finished. Early completions count today. Unfinished sessions move forward each day. Progress uses completed sessions. Browser storage is local, so export a backup to transfer devices.'));break
  }
 }
 document.addEventListener('click',ev=>{const b=ev.target.closest('[data-a]');if(b)act(b.dataset.a,b.dataset.v)})
 setInterval(()=>{if(timer)tick();if(!modal.open&&!creating()&&now!==today()){const d=today();if(date===now)date=d;now=d;render()}},1000)
-window.addEventListener('storage',ev=>{if(ev.key===key&&ev.newValue&&!modal.open)try{st=validate(JSON.parse(ev.newValue));undo=null;render()}catch{}})
+window.addEventListener('storage',ev=>{if(!demoState&&ev.key===key&&ev.newValue&&!modal.open)try{st=validate(JSON.parse(ev.newValue));undo=null;render()}catch{}})
 render()
 if(location.hash==='#practice')openPractice()
+if(location.hash==='#demo')demo()
+startClock()
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('./sw.js').catch(()=>{})
