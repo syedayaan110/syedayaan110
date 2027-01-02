@@ -40,7 +40,7 @@ RailAI started with our college hackathon team. You can follow a train on the ma
 
 [Open the tracker](https://railai-sentinel-x.vercel.app/) · [Beginner walkthrough](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BEGINNER_GUIDE.md) · [Android preview](https://github.com/syedayaan110/RailAI-Sentinel-X/releases/tag/v7.0.1-preview1) · [How it works](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/ARCHITECTURE.md)
 
-**Try it without a live lookup.** Open **History**, load **12002**, then select **LAR · Lalitpur** and **30 days**. The [29 archived reports](https://railai-sentinel-x.vercel.app/api/v7/history?train=12002&station=LAR) show a median arrival delay of **17 minutes**.
+**[Play a sample journey](https://railai-sentinel-x.vercel.app/#board)** · Choose **My stop → Lalitpur Jn**, then press **Play demo**. Follow the remaining stops on the route and use **Stop history** to compare the arrival with [29 archived reports](https://railai-sentinel-x.vercel.app/api/v7/history?train=12002&station=LAR). [Desktop view](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/assets/passenger.jpg) · [Mobile view](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/assets/phone.jpg)
 
 **How close were the forecasts?** On 185,240 archived trips between consecutive stops, the LightGBM model missed the next arrival by **6.68 minutes** on average. Assuming the delay stayed the same gave **9.32 minutes**. [See the comparison](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/BENCHMARKS.md) and [limits of the 92-train archive](https://github.com/syedayaan110/RailAI-Sentinel-X/blob/main/docs/MODEL_CARD.md).
 
